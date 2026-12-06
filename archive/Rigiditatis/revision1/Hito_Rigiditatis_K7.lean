@@ -12,7 +12,7 @@ open Matrix BigOperators
 namespace QCAL_Rigiditatis_Candidate
 
 set_option maxHeartbeats 0
-set_option maxRecDepth 100000
+set_option maxRecDepth 4096
 
 /-! ## Parte 1: Gramiano exacto de K_7 y determinante 7^5 -/
 
@@ -85,17 +85,245 @@ def eigenDiag : Matrix (Fin 15) (Fin 15) ℚ :=
   Matrix.diagonal (fun i => if i.val < 10 then 1 else 7)
 
 -- Certificados de tamaño fijo: no se desarrolla el determinante de orden 15.
+private theorem eigenbasis_certificate_row0 (j : Fin 15) :
+    (G_K7 * basisQ) 0 j = (basisQ * eigenDiag) 0 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row1 (j : Fin 15) :
+    (G_K7 * basisQ) 1 j = (basisQ * eigenDiag) 1 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row2 (j : Fin 15) :
+    (G_K7 * basisQ) 2 j = (basisQ * eigenDiag) 2 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row3 (j : Fin 15) :
+    (G_K7 * basisQ) 3 j = (basisQ * eigenDiag) 3 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row4 (j : Fin 15) :
+    (G_K7 * basisQ) 4 j = (basisQ * eigenDiag) 4 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row5 (j : Fin 15) :
+    (G_K7 * basisQ) 5 j = (basisQ * eigenDiag) 5 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row6 (j : Fin 15) :
+    (G_K7 * basisQ) 6 j = (basisQ * eigenDiag) 6 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row7 (j : Fin 15) :
+    (G_K7 * basisQ) 7 j = (basisQ * eigenDiag) 7 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row8 (j : Fin 15) :
+    (G_K7 * basisQ) 8 j = (basisQ * eigenDiag) 8 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row9 (j : Fin 15) :
+    (G_K7 * basisQ) 9 j = (basisQ * eigenDiag) 9 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row10 (j : Fin 15) :
+    (G_K7 * basisQ) 10 j = (basisQ * eigenDiag) 10 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row11 (j : Fin 15) :
+    (G_K7 * basisQ) 11 j = (basisQ * eigenDiag) 11 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row12 (j : Fin 15) :
+    (G_K7 * basisQ) 12 j = (basisQ * eigenDiag) 12 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row13 (j : Fin 15) :
+    (G_K7 * basisQ) 13 j = (basisQ * eigenDiag) 13 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
+private theorem eigenbasis_certificate_row14 (j : Fin 15) :
+    (G_K7 * basisQ) 14 j = (basisQ * eigenDiag) 14 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, eigenDiag, Matrix.diagonal]
+
 theorem eigenbasis_certificate : G_K7 * basisQ = basisQ * eigenDiag := by
-  ext i j
-  fin_cases i <;> fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, basisQinv, dualG, eigenDiag, Matrix.diagonal, Matrix.one_apply]
+  apply Matrix.ext
+  intro i j
+  fin_cases i
+  · exact eigenbasis_certificate_row0 j
+  · exact eigenbasis_certificate_row1 j
+  · exact eigenbasis_certificate_row2 j
+  · exact eigenbasis_certificate_row3 j
+  · exact eigenbasis_certificate_row4 j
+  · exact eigenbasis_certificate_row5 j
+  · exact eigenbasis_certificate_row6 j
+  · exact eigenbasis_certificate_row7 j
+  · exact eigenbasis_certificate_row8 j
+  · exact eigenbasis_certificate_row9 j
+  · exact eigenbasis_certificate_row10 j
+  · exact eigenbasis_certificate_row11 j
+  · exact eigenbasis_certificate_row12 j
+  · exact eigenbasis_certificate_row13 j
+  · exact eigenbasis_certificate_row14 j
 
-theorem inverse_basis_certificate : basisQ * basisQinv = 1 := by
-  ext i j
-  fin_cases i <;> fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, basisQinv, dualG, eigenDiag, Matrix.diagonal, Matrix.one_apply]
+private theorem inverse_basis_certificate_row0 (j : Fin 15) :
+    (basisQ * basisQinv) 0 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 0 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
 
-theorem dual_inverse_certificate : G_K7 * dualG = 1 := by
-  ext i j
-  fin_cases i <;> fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, basisQinv, dualG, eigenDiag, Matrix.diagonal, Matrix.one_apply]
+private theorem inverse_basis_certificate_row1 (j : Fin 15) :
+    (basisQ * basisQinv) 1 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 1 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row2 (j : Fin 15) :
+    (basisQ * basisQinv) 2 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 2 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row3 (j : Fin 15) :
+    (basisQ * basisQinv) 3 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 3 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row4 (j : Fin 15) :
+    (basisQ * basisQinv) 4 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 4 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row5 (j : Fin 15) :
+    (basisQ * basisQinv) 5 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 5 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row6 (j : Fin 15) :
+    (basisQ * basisQinv) 6 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 6 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row7 (j : Fin 15) :
+    (basisQ * basisQinv) 7 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 7 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row8 (j : Fin 15) :
+    (basisQ * basisQinv) 8 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 8 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row9 (j : Fin 15) :
+    (basisQ * basisQinv) 9 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 9 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row10 (j : Fin 15) :
+    (basisQ * basisQinv) 10 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 10 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row11 (j : Fin 15) :
+    (basisQ * basisQinv) 11 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 11 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row12 (j : Fin 15) :
+    (basisQ * basisQinv) 12 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 12 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row13 (j : Fin 15) :
+    (basisQ * basisQinv) 13 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 13 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+private theorem inverse_basis_certificate_row14 (j : Fin 15) :
+    (basisQ * basisQinv) 14 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 14 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, basisQ, basisQinv, Matrix.one_apply]
+
+theorem inverse_basis_certificate : basisQ * basisQinv = (1 : Matrix (Fin 15) (Fin 15) ℚ) := by
+  apply Matrix.ext
+  intro i j
+  fin_cases i
+  · exact inverse_basis_certificate_row0 j
+  · exact inverse_basis_certificate_row1 j
+  · exact inverse_basis_certificate_row2 j
+  · exact inverse_basis_certificate_row3 j
+  · exact inverse_basis_certificate_row4 j
+  · exact inverse_basis_certificate_row5 j
+  · exact inverse_basis_certificate_row6 j
+  · exact inverse_basis_certificate_row7 j
+  · exact inverse_basis_certificate_row8 j
+  · exact inverse_basis_certificate_row9 j
+  · exact inverse_basis_certificate_row10 j
+  · exact inverse_basis_certificate_row11 j
+  · exact inverse_basis_certificate_row12 j
+  · exact inverse_basis_certificate_row13 j
+  · exact inverse_basis_certificate_row14 j
+
+private theorem dual_inverse_certificate_row0 (j : Fin 15) :
+    (G_K7 * dualG) 0 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 0 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row1 (j : Fin 15) :
+    (G_K7 * dualG) 1 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 1 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row2 (j : Fin 15) :
+    (G_K7 * dualG) 2 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 2 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row3 (j : Fin 15) :
+    (G_K7 * dualG) 3 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 3 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row4 (j : Fin 15) :
+    (G_K7 * dualG) 4 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 4 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row5 (j : Fin 15) :
+    (G_K7 * dualG) 5 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 5 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row6 (j : Fin 15) :
+    (G_K7 * dualG) 6 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 6 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row7 (j : Fin 15) :
+    (G_K7 * dualG) 7 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 7 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row8 (j : Fin 15) :
+    (G_K7 * dualG) 8 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 8 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row9 (j : Fin 15) :
+    (G_K7 * dualG) 9 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 9 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row10 (j : Fin 15) :
+    (G_K7 * dualG) 10 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 10 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row11 (j : Fin 15) :
+    (G_K7 * dualG) 11 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 11 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row12 (j : Fin 15) :
+    (G_K7 * dualG) 12 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 12 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row13 (j : Fin 15) :
+    (G_K7 * dualG) 13 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 13 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+private theorem dual_inverse_certificate_row14 (j : Fin 15) :
+    (G_K7 * dualG) 14 j = ((1 : Matrix (Fin 15) (Fin 15) ℚ)) 14 j := by
+  fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, dualG, Matrix.one_apply]
+
+theorem dual_inverse_certificate : G_K7 * dualG = (1 : Matrix (Fin 15) (Fin 15) ℚ) := by
+  apply Matrix.ext
+  intro i j
+  fin_cases i
+  · exact dual_inverse_certificate_row0 j
+  · exact dual_inverse_certificate_row1 j
+  · exact dual_inverse_certificate_row2 j
+  · exact dual_inverse_certificate_row3 j
+  · exact dual_inverse_certificate_row4 j
+  · exact dual_inverse_certificate_row5 j
+  · exact dual_inverse_certificate_row6 j
+  · exact dual_inverse_certificate_row7 j
+  · exact dual_inverse_certificate_row8 j
+  · exact dual_inverse_certificate_row9 j
+  · exact dual_inverse_certificate_row10 j
+  · exact dual_inverse_certificate_row11 j
+  · exact dual_inverse_certificate_row12 j
+  · exact dual_inverse_certificate_row13 j
+  · exact dual_inverse_certificate_row14 j
 
 theorem det_G_K7 : G_K7.det = 7 ^ 5 := by
   have hq := congrArg Matrix.det inverse_basis_certificate
@@ -161,7 +389,7 @@ theorem fourier_fourth_power_involution (y : Fin 5 → ZMod 7) :
 -- Conteo exacto de los 16807 sectores del grupo discriminante
 theorem discriminant_sectors_count :
     Fintype.card (Fin 5 → ZMod 7) = 16807 := by
-  decide
+  simp [Fintype.card_fun, ZMod.card]
 
 theorem det_deformed_dual_metric (d : Fin 15 → ℚ) :
     (Matrix.diagonal d * dualG * Matrix.diagonal d).det = (∏ j : Fin 15, d j) ^ 2 / (7 ^ 5) := by
