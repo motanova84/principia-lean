@@ -1,5 +1,9 @@
 # PRINCIPIA GEOMETRIAE RELATIONIS
-### Corpus Formalis · Relatio · Observatio · Unitatis · QCAL ∞³
+### QCAL ∞³ · Corpus Formalis · Relatio · Observatio · Unitatis
+
+*Formalización en Lean 4 del Tratado de la Geometría de la Relación*
+
+> Geometria est vestigium relationis. — La geometría es la huella de la relación.
 
 **José Manuel Mota Burruezo (JMMB Ψ)** · [ORCID 0009-0002-1923-0773](https://orcid.org/0009-0002-1923-0773)
 
@@ -16,6 +20,84 @@ Formal mathematical foundations in Lean 4 and Mathlib. Reproducible proofs and m
 Este corpus reúne geometría discreta, retículos, dualidad, códigos correctores, análisis armónico, geometría cónica y protocolos de evidencia reproducible. La rama de archivo conserva las fuentes históricas y sus revisiones sin confundir su registro con su certificación por el kernel.
 
 **Referencia de publicación aportada por el autor:** [10.5281/zenodo.24908393](https://doi.org/10.5281/zenodo.24908393). Los metadatos del depósito no han sido contrastados independientemente en esta actualización.
+
+## Lectura técnica inmediata
+
+**Qué contiene:** una biblioteca Lean, un archivo de candidatos matemáticos y herramientas Python de evidencia reproducible. **Qué está verificado:** compilación de la biblioteca principal en ejecuciones registradas, auditoría parcial de declaraciones seleccionadas y 22 pruebas Python aprobadas en la revisión indicada abajo. **Qué no está cerrado:** certificación integral de LIBER I, unificación con la función ξ de Riemann y validación física del marco QCAL.
+
+### El hito de investigación: Trinitas K₇
+
+| Registro | Resultado matemático o objetivo | Estado formal |
+|---|---|---|
+| Geometría | dim ker B = 15; det G = 7⁵ = 16807 | Identidades de proyección e inversión general auditadas bajo hipótesis; certificado integral K₇ pendiente |
+| Información | Código binario [35,15,5], restitución única si 2t+s<5 | Desarrollo archivado; auditoría estricta del módulo no superada en la ejecución citada |
+| Fase aritmética | Scattering exponencial y cociente de funciones Gamma | Reducción diferencial auditada; identidad de scattering completa y conexión con ξ no certificadas |
+
+La conexión de los tres registros es el programa matemático del tratado, no un teorema de unificación ya acreditado. No se afirma optimalidad del código respecto de todos los códigos posibles.
+
+### Compilación rápida
+
+Requiere Elan, Lean y Lake. Se utiliza la versión fijada en [lean-toolchain](lean-toolchain), **4.19.0**, y Mathlib v4.19.0 en [lakefile.toml](lakefile.toml), no una etiqueta stable flotante.
+
+```bash
+git clone -b relatio-rigiditatis-archive https://github.com/motanova84/principia-lean.git
+cd principia-lean
+lake update
+lake exe cache get
+lake build
+python3 -m unittest discover -s Recuperatio/PGCR -p 'test_*.py' -v
+```
+
+Para revisar una declaración individual de los módulos archivados, tras preparar Mathlib:
+
+```bash
+lake env lean archive/Rigiditatis/revision1/RelatioProjector.lean
+lake env lean archive/Rigiditatis/revision1/Fourier7.lean
+lake env lean archive/Rigiditatis/ReductioAnalytica.lean
+```
+
+Los comandos #print axioms incluidos en las fuentes permiten examinar las dependencias axiomáticas. La compilación de Principia no incluye automáticamente Recuperatio ni archive. Para reproducibilidad completa queda fijar y conservar el manifiesto transitivo de Lake.
+
+### Theoremata — declaraciones reales, no nombres propuestos
+
+| Fuente | Declaración | Alcance / evidencia |
+|---|---|---|
+| [Gradus01K7](Principia/Relatio/Gradus01K7.lean) | card_vertices, card_R0, card_Aristas, card_Triangulos | 7 vértices, 42 pares orientados, 21 aristas, 35 triángulos; biblioteca principal |
+| [GradusI](Principia/Relatio/GradusI.lean) | k7_edges, theorema_I_001_formula | Conteo de aristas; biblioteca principal |
+| [RelatioProjector](archive/Rigiditatis/revision1/RelatioProjector.lean) | gram_block_idempotent_general, gram_inverse_of_square, gram_inverse_formula_general, projector_of_square | Auditoría explícita aprobada, con hipótesis algebraicas |
+| [Fourier7](archive/Rigiditatis/revision1/Fourier7.lean) | character_orthogonality, Fourier_square, Fourier_fourth_power, Fourier_unitary | Auditoría explícita aprobada; carácter y normalización como hipótesis |
+| [ReductioAnalytica](archive/Rigiditatis/ReductioAnalytica.lean) | radial_bessel_chain, det_congruence, compensation_trace, stabilizer_counterfamily | Auditoría explícita aprobada; no demuestra la identidad con ξ |
+| [CircuirisGeometriaPura](Recuperatio/Circuiris/CircuirisGeometriaPura.lean) | Gamma_on_cone_mantle, Gamma_at_fold_section, precession_axis_unit | Candidatos registrados; auditoría pendiente |
+| [HarmonicFrequencyAnchor](Recuperatio/PGCR/HarmonicFrequencyAnchor.lean) | sum_modal_frequencies_exact, psiOrient_bounds | Candidatos registrados; auditoría Lean pendiente |
+
+Los resultados auditados se refieren a la ejecución histórica enlazada en la sección 9, no a una certificación exhaustiva de todas las declaraciones.
+
+### Estructura real del repositorio
+
+```text
+principia-lean/
+├── Principia.lean
+├── Principia/Relatio/           # Biblioteca principal
+├── archive/Rigiditatis/        # Fuentes históricas
+│   ├── revision1/              # Candidatos revisados
+│   └── audit_axioms.py
+├── Recuperatio/
+│   ├── *.lean                  # Incidencia, Gramiano, dualidad
+│   ├── Circuiris/              # Geometría cónica Lean/Python
+│   └── PGCR/                   # Coherencia, certificados, dinámica, tests
+├── assets/                     # Lámina vectorial Circuiris
+├── .github/workflows/          # CI y auditoría
+├── lakefile.toml
+├── lean-toolchain
+├── LICENSE
+└── README.md
+```
+
+Cycli, Gramianus, Codex, MetricaAnisotropa, PhasisRiemann y Trinidad son nombres conceptuales propuestos para una futura reorganización, no rutas actualmente existentes. No se han trasladado archivos ni creado dependencias ficticias.
+
+### Contextus — LIBER I: RELATIO
+
+El recorrido editorial de los Gradus I–XVIII propuesto por el autor articula cuatro líneas: incidencia y ciclos (I–III), métrica y restitución (IV–VII), memoria y simetría (VIII–XII), y observabilidad y corrección toroidal (XIII–XVIII). Es un mapa temático del tratado, no un inventario de capítulos ya formalizados íntegramente en este repositorio.
 
 ## Índice
 
@@ -83,6 +165,23 @@ El código triangular binario [35,15,5] tiene 35 coordenadas, dimensión 15 y di
 La transformada de Fourier finita sobre U se estudia con un carácter aditivo fiel: F² es reflexión, F⁴=I y F es unitaria bajo las hipótesis del módulo. La realización concreta del carácter y las multiplicidades espectrales no se consideran certificadas por mera inclusión en el archivo.
 
 El módulo MensaCedrina estudia la escisión 15=1+14 y el perfil anisótropo b*=(2,−1/14,…,−1/14), cuya traza es 1. La compensación del perfil no implica conservación de volumen sin condiciones adicionales.
+
+### Phasis arithmetica — alcance de la reducción
+
+Para el operador radial de referencia \(H_A=-\partial_u^2+1/4+A e^{4u}\), con \(A>0\), energía \(1/4+\tau^2\) y solución decreciente en el extremo de potencial creciente, la reducción de Bessel conduce al cociente de reflexión (convención de onda incidente \(e^{i\tau u}\)):
+
+$
+s_A(\tau)=\frac{\Gamma(i\tau/2)}{\Gamma(-i\tau/2)}
+\left(\frac{\sqrt A}{4}\right)^{-i\tau},\qquad \tau\ne0.
+$
+
+Con \(A=16\pi^2\) y \(\tau=2\sigma\):
+
+$
+s_A(2\sigma)=\frac{\Gamma(i\sigma)}{\Gamma(-i\sigma)}\pi^{-2i\sigma}.
+$
+
+Esta expresión se obtiene con una elección explícita del potencial y de la parametrización espectral. La reducción diferencial está en ReductioAnalytica; la construcción completa del operador de scattering, su fase Gamma y una identidad con la función ξ de Riemann no están certificadas por ese módulo. No se deduce la hipótesis de Riemann.
 
 ## 3. CIRCUIRIS — Geometria pura
 
@@ -258,7 +357,7 @@ Inventario de la rama de trabajo al incorporar Circuiris (commit [8d6f409](https
 - [circuiris_geometria.py](Recuperatio/Circuiris/circuiris_geometria.py)
 - [Lámina vectorial SVG](assets/circuiris_geometria.svg)
 
-Total del inventario: **29 archivos Lean** (3 principales, 13 históricos/revisiones y 13 de Recuperatio), sujetos a sus alcances respectivos.
+Total del inventario: **28 archivos Lean** (3 principales, 13 históricos/revisiones y 12 de Recuperatio), sujetos a sus alcances respectivos.
 
 ## 8. Reproducción
 
@@ -335,7 +434,15 @@ Los módulos Recuperatio y Circuiris no están incluidos en el bucle de esta aud
 
 La inclusión en GitHub, los hashes y el DOI garantizan distintas formas de trazabilidad, no por sí solos verdad matemática, validez empírica o reconocimiento oficial. Las pruebas aceptadas por Lean acreditan únicamente las proposiciones formalizadas bajo sus dependencias y supuestos. Las referencias a QCAL, πCODE y la frecuencia f₀ describen el marco del autor; no se afirma certificación científica externa ni medición física sin evidencia adicional.
 
-[Licencia del repositorio](LICENSE). Se conservan las versiones históricas.
+[Licencia del repositorio: Apache-2.0](LICENSE), según el archivo LICENSE existente. CC BY 4.0 para el texto matemático es una propuesta editorial del autor; su alcance y aplicación documental requieren una declaración de licencia específica. Se conservan las versiones históricas.
+
+### Lex Non Coactionis
+
+Este repositorio no impone una dirección ni fuerza una coincidencia. Cada afirmación debe poder contrastarse con su fuente, hipótesis y evidencia. Si encuentras un error, abre un [issue](https://github.com/motanova84/principia-lean/issues) con el commit, la versión de Lean, el comando de reproducción y el diagnóstico. Las refutaciones y las correcciones forman parte del recorrido científico.
+
+*Relatio orientatur. Limes revelatur. Structura manet.*
+
+La relación se orienta. La frontera se revela. La estructura permanece.
 
 ---
 
