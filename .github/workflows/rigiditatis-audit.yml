@@ -1,0 +1,44 @@
+name: Rigiditatis candidate audit
+on:
+  push:
+    branches: [relatio-rigiditatis-archive]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Audit each candidate independently
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p audit
+          status=0
+          for name in Hito_Rigiditatis_K7 CodigoTriangularK7_35_15_5 Fourier7 ReductioAnalytica MensaCedrina; do
+            file="archive/Rigiditatis/$name.lean"
+            sha256sum "$file" >> audit/SHA256SUMS
+            if lake env lean "$file" > "audit/$name.log" 2>&1; then
+              if grep -Eq 'sorryAx|declaration uses .sorry.' "audit/$name.log"; then
+                echo "$name: AXIOM AUDIT FAILED" | tee -a audit/status.txt
+                status=1
+              else
+                echo "$name: COMPILED (explicit printed axioms only)" | tee -a audit/status.txt
+              fi
+            else
+              echo "$name: COMPILATION FAILED" | tee -a audit/status.txt
+              status=1
+            fi
+          done
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rigiditatis-audit
+          path: audit/
+          if-no-files-found: warn
