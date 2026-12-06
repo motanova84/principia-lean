@@ -156,7 +156,8 @@ theorem Fourier_unitary (c : PrimitiveCharacter) (a : ℂ) (ha : a * a * 16807 =
     _ = ∑ y : U, (a * a) * c.chi (bilinear (-x + z) y) := by
       apply Finset.sum_congr rfl
       intro y hy
-      rw [_root_.star_mul, har, c.conjugate, bilinear_add_left, bilinear_neg_left, c.add,
+      rw [show star (a * c.chi (bilinear y x)) = star (c.chi (bilinear y x)) * star a by
+        exact star_mul _ _, har, c.conjugate, bilinear_add_left, bilinear_neg_left, c.add,
         bilinear_symm x y, bilinear_symm z y]
       ring
     _ = (a * a) * (if -x + z = 0 then 16807 else 0) := by
