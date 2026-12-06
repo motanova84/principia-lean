@@ -29,7 +29,7 @@ jobs:
           status=0
           ulimit -s 65536
           lake env lean --version | tee audit/lean-version.txt
-          for name in RelatioProjector CodigoTriangularK7_35_15_5 Fourier7 ReductioAnalytica MensaCedrina Hito_Rigiditatis_K7; do
+          for name in RelatioProjector HitoStructural CodigoTriangularK7_35_15_5 Fourier7 ReductioAnalytica MensaCedrina Hito_Rigiditatis_K7; do
             file="archive/Rigiditatis/$name.lean"
             if [ -f "archive/Rigiditatis/revision1/$name.lean" ]; then file="archive/Rigiditatis/revision1/$name.lean"; fi
             sha256sum "$file" >> audit/SHA256SUMS
