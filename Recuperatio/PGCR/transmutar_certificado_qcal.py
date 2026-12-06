@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""PGCR-QCAL 3.0-TRANSMUTATIO. Evidence packaging, not accreditation."""
+"""PGCR-QCAL 3.1-RESONANTIA-ACTIVA. Evidence packaging, not accreditation."""
 import argparse
 import hashlib
 import json
 from pathlib import Path
+from fractions import Fraction
+from pgcr_harmonic import evaluate_toroidal_dynamics
 from pgcr_certificate import collect_evidence, merkle, canonical
 
 DOI = "10.5281/zenodo.24908393"
@@ -47,7 +49,7 @@ def document_evidence(source):
         ]
     }
 
-def transmute_textual_inspection(source_path):
+def transmute_textual_inspection(source_path, evolution_t_sec=Fraction(0), v_defect=None):
     source = Path(source_path)
     if source.is_dir() and not source.is_symlink():
         evidence = {"source_kind": "git_repository",
@@ -55,7 +57,7 @@ def transmute_textual_inspection(source_path):
     else:
         evidence = document_evidence(source)
     envelope = {
-        "protocol": "PGCR-QCAL", "version": "3.0-TRANSMUTATIO",
+        "protocol": "PGCR-QCAL", "version": "3.1-RESONANTIA-ACTIVA",
         "protocol_author": "José Manuel Mota Burruezo",
         "protocol_orcid": "0009-0002-1923-0773",
         "reference_doi": DOI,
@@ -72,6 +74,17 @@ def transmute_textual_inspection(source_path):
         "trusted_timestamp": None,
         "digital_signature": None
     }
+    # Keep the permanent evidence commitment independent of model time.
+    permanent_root = (evidence["repository_evidence"]["evidence"]["source_merkle_sha256"]
+                      if evidence["source_kind"] == "git_repository"
+                      else evidence["source_merkle_sha256"])
+    envelope["permanent_evidence_sha256"] = sha(canonical(evidence))
+    envelope["dynamic_harmonic_state"] = evaluate_toroidal_dynamics(
+        evolution_t_sec, v_defect=v_defect,
+        permanent_merkle_sha256=permanent_root)
+    envelope["dynamic_harmonic_state"]["coordinate_provenance"] = (
+        "zero reference model, not an observed defect vector" if v_defect is None
+        else "caller-supplied model coordinates, not independently verified")
     envelope["envelope_sha256"] = sha(canonical(envelope))
     return envelope
 
@@ -79,10 +92,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--time", default="0", help="Exact rational evolution time in seconds")
     args = parser.parse_args()
     if args.source.resolve() == args.output.resolve():
         parser.error("Output must not overwrite original evidence")
-    result = transmute_textual_inspection(args.source)
+    result = transmute_textual_inspection(args.source, Fraction(args.time))
     # Exclusive creation protects the original and existing certificates.
     with args.output.open("x", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, sort_keys=True, indent=2)
