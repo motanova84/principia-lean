@@ -1,0 +1,17 @@
+name: Lean CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+      - name: Audit Gradus I
+        run: |
+          set -o pipefail
+          lake env lean Principia/Relatio/GradusI.lean | tee axioms.log
+          if grep -q 'sorryAx' axioms.log; then exit 1; fi
