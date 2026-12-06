@@ -27,10 +27,13 @@ jobs:
           set -uo pipefail
           mkdir -p audit
           status=0
+          ulimit -s 65536
+          lake env lean --version | tee audit/lean-version.txt
           for name in Hito_Rigiditatis_K7 CodigoTriangularK7_35_15_5 Fourier7 ReductioAnalytica MensaCedrina; do
             file="archive/Rigiditatis/$name.lean"
+            if [ -f "archive/Rigiditatis/revision1/$name.lean" ]; then file="archive/Rigiditatis/revision1/$name.lean"; fi
             sha256sum "$file" >> audit/SHA256SUMS
-            if lake env lean "$file" > "audit/$name.log" 2>&1; then
+            if lake env lean -s 65536 "$file" > "audit/$name.log" 2>&1; then
               if grep -Eq 'sorryAx|declaration uses .sorry.' "audit/$name.log"; then
                 echo "$name: AXIOM AUDIT FAILED" | tee -a audit/status.txt
                 status=1
@@ -39,6 +42,7 @@ jobs:
               fi
             else
               echo "$name: COMPILATION FAILED" | tee -a audit/status.txt
+              cat "audit/$name.log"
               status=1
             fi
           done
