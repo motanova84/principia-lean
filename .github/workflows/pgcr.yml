@@ -1,0 +1,27 @@
+name: PGCR exact geometry
+on:
+  push:
+    branches: [relatio-rigiditatis-archive]
+    paths:
+      - 'Recuperatio/PGCR/**'
+      - '.github/workflows/pgcr.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-arithmetic:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact rational regression tests
+        run: |
+          set -o pipefail
+          mkdir -p pgcr-evidence
+          git rev-parse HEAD > pgcr-evidence/commit.txt
+          sha256sum Recuperatio/PGCR/*.py Recuperatio/PGCR/*.lean > pgcr-evidence/SHA256SUMS
+          python3 -m unittest discover -s Recuperatio/PGCR -p 'test_*.py' -v 2>&1 | tee pgcr-evidence/tests.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pgcr-exact-evidence
+          path: pgcr-evidence/
