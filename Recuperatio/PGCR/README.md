@@ -31,3 +31,7 @@ Use integers or rational strings, not floats.
 The output contains the Hodge components' energies, residue vector, exact conditional rational coherence, source manifest and report digest.
 
 No successful compilation or actual corpus-wide score is asserted by this registration.
+
+## Persistent publication reference
+
+DOI supplied by José Manuel Mota Burruezo: [10.5281/zenodo.24908393](https://doi.org/10.5281/zenodo.24908393). The deposit metadata and version have not been independently checked here. This reference does not certify the formal proofs.
