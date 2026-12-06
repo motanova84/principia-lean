@@ -1,4 +1,4 @@
-name = "principia-lean"
+name = "principia"
 version = "0.1.0"
 defaultTargets = ["Principia", "Auditio"]
 
