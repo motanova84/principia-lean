@@ -86,19 +86,16 @@ def eigenDiag : Matrix (Fin 15) (Fin 15) ℚ :=
 
 -- Certificados de tamaño fijo: no se desarrolla el determinante de orden 15.
 theorem eigenbasis_certificate : G_K7 * basisQ = basisQ * eigenDiag := by
-  have h : ∀ i j : Fin 15, (G_K7 * basisQ) i j = (basisQ * eigenDiag) i j := by decide
   ext i j
-  exact h i j
+  fin_cases i <;> fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, basisQinv, dualG, eigenDiag, Matrix.diagonal, Matrix.one_apply]
 
 theorem inverse_basis_certificate : basisQ * basisQinv = 1 := by
-  have h : ∀ i j : Fin 15, (basisQ * basisQinv) i j = (1 : Matrix (Fin 15) (Fin 15) ℚ) i j := by decide
   ext i j
-  exact h i j
+  fin_cases i <;> fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, basisQinv, dualG, eigenDiag, Matrix.diagonal, Matrix.one_apply]
 
 theorem dual_inverse_certificate : G_K7 * dualG = 1 := by
-  have h : ∀ i j : Fin 15, (G_K7 * dualG) i j = (1 : Matrix (Fin 15) (Fin 15) ℚ) i j := by decide
   ext i j
-  exact h i j
+  fin_cases i <;> fin_cases j <;> norm_num [Matrix.mul_apply, Fin.sum_univ_succ, G_K7, pairs15, basisQ, basisQinv, dualG, eigenDiag, Matrix.diagonal, Matrix.one_apply]
 
 theorem det_G_K7 : G_K7.det = 7 ^ 5 := by
   have hq := congrArg Matrix.det inverse_basis_certificate
