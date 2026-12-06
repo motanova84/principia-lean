@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PGCR-QCAL v3 evidence certificate",
+  "type": "object",
+  "required": [
+    "protocol",
+    "version",
+    "author",
+    "orcid",
+    "zenodo_doi",
+    "reference_frequency_hz",
+    "geometry",
+    "evidence",
+    "measurement",
+    "picode_discriminant",
+    "certification_status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {
+      "const": "PGCR-QCAL"
+    },
+    "version": {
+      "const": "3.0"
+    },
+    "author": {
+      "const": "José Manuel Mota Burruezo"
+    },
+    "orcid": {
+      "const": "0009-0002-1923-0773"
+    },
+    "zenodo_doi": {
+      "const": "10.5281/zenodo.24908393"
+    },
+    "reference_frequency_hz": {
+      "const": "1417001/10000"
+    },
+    "geometry": {
+      "type": "object",
+      "required": [
+        "vertices",
+        "edges",
+        "cycle_rank",
+        "gauge_rank",
+        "gram_determinant"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "vertices": {
+          "const": 7
+        },
+        "edges": {
+          "const": 21
+        },
+        "cycle_rank": {
+          "const": 15
+        },
+        "gauge_rank": {
+          "const": 6
+        },
+        "gram_determinant": {
+          "const": 16807
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "commit",
+        "source_merkle_sha256",
+        "path_manifest_sha256",
+        "source_count",
+        "dependency_graph",
+        "axiom_audit",
+        "lean_version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_merkle_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "path_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "source_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dependency_graph": {
+          "type": "object"
+        },
+        "axiom_audit": {
+          "type": "object"
+        },
+        "lean_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "measurement": {
+      "type": "object",
+      "required": [
+        "gauge_energy",
+        "cycle_energy",
+        "audit_coverage",
+        "psi_exact"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "gauge_energy": {
+          "type": "string",
+          "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+        },
+        "cycle_energy": {
+          "type": "string",
+          "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+        },
+        "audit_coverage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "psi_exact": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "picode_discriminant": {
+      "type": "object",
+      "required": [
+        "sector_index_16807",
+        "y_F7_5",
+        "x_U_F7_6",
+        "sum_mod_7",
+        "op_return_hex"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "sector_index_16807": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16806
+        },
+        "y_F7_5": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          }
+        },
+        "x_U_F7_6": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          }
+        },
+        "sum_mod_7": {
+          "const": 0
+        },
+        "op_return_hex": {
+          "type": "null"
+        }
+      }
+    },
+    "certification_status": {
+      "enum": [
+        "PENDING",
+        "REJECTED"
+      ]
+    }
+  }
+}
