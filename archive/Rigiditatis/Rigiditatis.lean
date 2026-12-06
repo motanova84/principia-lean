@@ -1,0 +1,4 @@
+import Hito_Rigiditatis_K7
+import CodigoTriangularK7_35_15_5
+import Fourier7
+import ReductioAnalytica
