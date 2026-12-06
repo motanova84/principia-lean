@@ -21,6 +21,15 @@ Este corpus reúne geometría discreta, retículos, dualidad, códigos corrector
 
 **Referencia de publicación aportada por el autor:** [10.5281/zenodo.24908393](https://doi.org/10.5281/zenodo.24908393). Los metadatos del depósito no han sido contrastados independientemente en esta actualización.
 
+
+## Documentum Magistrale — Editio XX
+
+**Principia Geometriae Relationis · LIBER I: RELATIO** — referencia de publicación facilitada por el autor.
+
+[Consultar publicación y archivos del depósito en Zenodo](https://doi.org/10.5281/zenodo.24908393)
+
+La correspondencia exacta entre la edición PDF y los archivos del depósito debe comprobarse en Zenodo. El DOI no sustituye la auditoría formal del corpus.
+
 ## Lectura técnica inmediata
 
 **Qué contiene:** una biblioteca Lean, un archivo de candidatos matemáticos y herramientas Python de evidencia reproducible. **Qué está verificado:** compilación de la biblioteca principal en ejecuciones registradas, auditoría parcial de declaraciones seleccionadas y 22 pruebas Python aprobadas en la revisión indicada abajo. **Qué no está cerrado:** certificación integral de LIBER I, unificación con la función ξ de Riemann y validación física del marco QCAL.
