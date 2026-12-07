@@ -1,0 +1,8 @@
+# II.036 — Cohomologia Primordialis
+Autor: José Manuel Mota Burruezo. Derivación analítica, no certificación Lean.
+Coframe e1=e^(-v/2)du,e2=dv,e3=Φe^(-v/2)dz; dual E1=e^(v/2)∂u,E2=∂v,E3=Φ^-1e^(v/2)∂z. de1=e12/2,de2=0,de3=-e23/2. de12=de23=0,de13=-e123 (corrige signo positivo del diálogo anterior).
+df=sum Ei(f)ei. Para α=sum ai ei, dα=(E1a2-E2a1+a1/2)e12+(E1a3-E3a1)e13+(E2a3-E3a2-a3/2)e23. Para β=b12 e12+b13 e13+b23 e23, dβ=(E3b12-E2b13+E1b23-b13)e123. d sobre grado 3 es cero.
+Orientación e123: *1=e123,*e1=e23,*e2=-e13,*e3=e12,*²=1. δ=(-1)^k *d*. δα=-E1a1-E2a2-E3a3+a2. δβ=(E2b12+E3b13-b12/2)e1+(-E1b12+E3b23)e2+(-E1b13-E2b23+b23/2)e3. δ(h e123)=-E1h e23+E2h e13-E3h e12.
+Q=d+δ, Q²=Δ_H, ΓQ=-QΓ. Con dominio autoadjunto compatible, la descomposición polar empareja espectros pares e impares no nulos. Cuando el calor es clase traza, Str exp(-tQ²)=dim ker Q_even-dim ker Q_odd. En compacto sin frontera el índice de de Rham es χ. En no compacto la diferencia de trazas infinitas no queda definida por emparejamiento. χ(T²)=0; no reproduce el término arquimediano.
+En complejo finito y morfismo de complejos A, aditividad de traza en sucesiones exactas da Tr(C^k)=Tr(B^k)+Tr(H^k)+Tr(B^(k+1)), y la suma alternada cancela fronteras. Extensión infinita requiere justificación de traza relativa. El fibrado estable de II.035 es distinto del complejo de Hodge.
+Vorticidad ω=d(X^flat), dω=0; con viscosidad Hodge y dominios adecuados ∂tω+L_Xω+νΔ_Hω=0. No se deduce control de estiramiento ni regularidad global. Positividad Weil pendiente. Lean asociado: CohomologiaPrimordialis.lean, núcleo algebraico sin certificado de compilación.
