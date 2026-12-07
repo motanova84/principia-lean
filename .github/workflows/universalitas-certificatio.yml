@@ -1,0 +1,88 @@
+name: Universalitas certificatio
+on:
+  push:
+    branches: [relatio-rigiditatis-archive]
+    paths:
+      - 'Universalitas/**'
+      - '.github/workflows/universalitas-certificatio.yml'
+      - 'lean-toolchain'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce numerical results and tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence-python
+          git rev-parse HEAD > evidence-python/commit.txt
+          python --version > evidence-python/python-version.txt
+          git ls-files -z Universalitas | sort -z | xargs -0 sha256sum > evidence-python/SHA256SUMS
+          python Universalitas/circuiris_lab.py > evidence-python/results.json
+          python -m unittest discover -s Universalitas -p 'test_*.py' -v 2>&1 | tee evidence-python/tests.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: universalitas-python
+          path: evidence-python/
+  lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bootstrap Lake manifest
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          if [ ! -f lake-manifest.json ]; then lake update; fi
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Compile independent candidates and inventory axioms
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p evidence-lean
+          git rev-parse HEAD > evidence-lean/commit.txt
+          git ls-files -z Universalitas | sort -z | xargs -0 sha256sum > evidence-lean/SHA256SUMS
+          lake env lean --version > evidence-lean/lean-version.txt
+          ulimit -s 65536
+          status=0
+          for file in Universalitas/*.lean; do
+            name="$(basename "$file" .lean)"
+            if timeout 300 lake env lean -s 65536 "$file" > "evidence-lean/$name.log" 2>&1; then
+              echo "$name: COMPILED" | tee -a evidence-lean/status.txt
+              if grep -q '#print axioms' "$file"; then
+                if python3 archive/Rigiditatis/audit_axioms.py "$file" "evidence-lean/$name.log" > "evidence-lean/$name.axioms.txt" 2>&1; then
+                  echo "$name: EXPLICIT AXIOM INVENTORY PASSED" | tee -a evidence-lean/status.txt
+                else
+                  echo "$name: AXIOM INVENTORY FAILED" | tee -a evidence-lean/status.txt
+                  status=1
+                fi
+              else
+                echo "$name: NO EXPLICIT AXIOM INVENTORY" | tee -a evidence-lean/status.txt
+                status=1
+              fi
+            else
+              echo "$name: COMPILE FAILED OR TIMED OUT" | tee -a evidence-lean/status.txt
+              cat "evidence-lean/$name.log"
+              status=1
+            fi
+          done
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: universalitas-lean
+          path: evidence-lean/
