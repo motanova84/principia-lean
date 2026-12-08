@@ -1,0 +1,15 @@
+test_bound (__main__.Checks.test_bound) ... ok
+test_graph (__main__.Checks.test_graph) ... ok
+test_hermitian (__main__.Checks.test_hermitian) ... ok
+test_norm (__main__.Checks.test_norm) ... ok
+test_residual (__main__.Checks.test_residual) ... ok
+test_resolvent (__main__.Checks.test_resolvent) ... ok
+test_schur (__main__.Checks.test_schur) ... ok
+test_tail (__main__.Checks.test_tail) ... ok
+test_throat (__main__.Checks.test_throat) ... ok
+test_universal_obstruction (__main__.Checks.test_universal_obstruction) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
