@@ -1,0 +1,1757 @@
+{
+  "schema": 1,
+  "revision": "28764e12b2741813c7210dcfddee285fac101f06",
+  "tree": "cba451604b9ffd8feb06b3baf94ad89ece636df4",
+  "scope": "full repository frozen before this consolidation",
+  "count": 291,
+  "lean": 140,
+  "universalitas_lean": 112,
+  "files": [
+    {
+      "path": ".github/copilot-instructions.md",
+      "sha": "121bca25d72a6e2fd1048d5d6d7984bf73e86e59",
+      "size": 956,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/lean-ci.yml",
+      "sha": "f64b8504844321e8234f987b3c853f496f4e9e7a",
+      "size": 1171,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/pgcr.yml",
+      "sha": "285cb1c5b105f659b29546420174b25bf8b41abe",
+      "size": 832,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/rigiditatis-audit.yml",
+      "sha": "133454808b05ea2e73001744d4ddbeec0f51fea1",
+      "size": 2269,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/universalitas-certificatio.yml",
+      "sha": "4d9ea0af683806c84b32ae762c083db9e22b9a0d",
+      "size": 3407,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/universalitas-completa.yml",
+      "sha": "1743ad1a8d0d575346887a4583bd9bf7232c0454",
+      "size": 4354,
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "mode": "100644"
+    },
+    {
+      "path": "Principia.lean",
+      "sha": "f1c08da495d7e938da5a53b2b8b7ddcd77346d60",
+      "size": 69,
+      "mode": "100644"
+    },
+    {
+      "path": "Principia/Relatio/Gradus01K7.lean",
+      "sha": "46575e46006fc813d3e490d40ce8e130f71ed9b7",
+      "size": 1668,
+      "mode": "100644"
+    },
+    {
+      "path": "Principia/Relatio/GradusI.lean",
+      "sha": "ac4d53d72204ca5d0b78fe215c3b6e5974a1c3ef",
+      "size": 1013,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "sha": "973c3f2107f4b50af61349df8ac999034e533fee",
+      "size": 26652,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/Circuiris/CircuirisGeometriaPura.lean",
+      "sha": "424a30e619b50ffeedfb516ba1153111ce6274ed",
+      "size": 4976,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/Circuiris/circuiris_geometria.py",
+      "sha": "71146ba25b1375d622549dbf28213d6d7fecdbee",
+      "size": 5090,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/ClausuraDiscriminantis.lean",
+      "sha": "42fbc8f57052210c22884a9337463476114fcca4",
+      "size": 3906,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/FourierDiscriminantBridge.lean",
+      "sha": "0a76fd899e70fdbd66a6194d1344a15aa87261b6",
+      "size": 663,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/CertificatioPGCR.lean",
+      "sha": "db90f40af62b256207f8b2641682cb5f7cd9a81c",
+      "size": 3470,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/HarmonicFrequencyAnchor.lean",
+      "sha": "7e275aa41909f1a2b1396d87cf5437f59040b1b6",
+      "size": 2569,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/Hodge7_PiCode_Bridge.lean",
+      "sha": "7c1b9aab2d375033032febdd3a82b0e5fb8d69a7",
+      "size": 5457,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/MensuraCoherentiae.lean",
+      "sha": "c0db8d954765ed1f25174d6f69c1172148cab215",
+      "size": 3753,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/README.md",
+      "sha": "22ec592615b860ed88591afaa4f359db7687441a",
+      "size": 2527,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/certificate.schema.json",
+      "sha": "d583da54fb966099b6fe6c26a8205591f329a592",
+      "size": 4041,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/pgcr_certificate.py",
+      "sha": "c7e1a5fd0c396b5a594058ccfdccbb295b2ac33b",
+      "size": 3076,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/pgcr_harmonic.py",
+      "sha": "ffb623ca7dff9622b3c6c9c45c86d2a94f260229",
+      "size": 2898,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/pgcr_hodge_picode.py",
+      "sha": "79f896bd72b44c5de2fc356efd9a54474704330d",
+      "size": 6980,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/pgcr_verify.py",
+      "sha": "017cd98b3e1a80907063805e34890cb6acce25a3",
+      "size": 3940,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/qcal_coherence_sensor.py",
+      "sha": "379111fcb90a83787c5d2bdd0d500e92c706d44b",
+      "size": 4212,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/test_certificate.py",
+      "sha": "93e5e091647e7081b58d93b052b0937f8ffe13cb",
+      "size": 2693,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/test_harmonic.py",
+      "sha": "31e7b2a42735645f19b6eb85cf4e36fc1ccce4cb",
+      "size": 2655,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/test_pgcr.py",
+      "sha": "31f09d6d0bbb8189978bc3da600a4ce0e8afc5a2",
+      "size": 2102,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/test_transmutatio.py",
+      "sha": "eb3fcd41aa5e071e8b65277192b251eb0f094f10",
+      "size": 2268,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PGCR/transmutar_certificado_qcal.py",
+      "sha": "af999901de9c68a4123fc0fc8f49697ab89c267a",
+      "size": 4709,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/PrimerEslabonDual.lean",
+      "sha": "1ac47e1a14004ff49aa7cc1ed350dc413b1837ea",
+      "size": 3266,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/QuotientIsomorphisms.lean",
+      "sha": "0688a10d762c22d74e52475f26c7108949dc0512",
+      "size": 2618,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/Relatio_Bloques_03_04_05.lean",
+      "sha": "1b41e63c6e3e8b4045688264f470480ee7ef04ba",
+      "size": 4344,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/ReticuloDual_Discriminante.lean",
+      "sha": "16d73d7c7a7a94f0a8c7da704641f48789ac1d5b",
+      "size": 4080,
+      "mode": "100644"
+    },
+    {
+      "path": "Recuperatio/SylvesterDeterminant.lean",
+      "sha": "c9c5fccd4e0122d1fe0de5e6ef07217fc37f5f10",
+      "size": 2850,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/08_HaarProjection.lean",
+      "sha": "166a94d588cc81e2cdf986664501ea3d28167500",
+      "size": 1246,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/08_HaarProjection.md",
+      "sha": "e56f9a24cd28e720f595b919c40bfd1af5d4fb5d",
+      "size": 1928,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Ancora_II063_II078.md",
+      "sha": "7feed1c081adec6a8c32483d4faa0e9ded202356",
+      "size": 1430,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ArchimedeaIntegralis.lean",
+      "sha": "8ad7f1d0a6835f54d6d5fd4f71c55ca564728a1f",
+      "size": 1312,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ArchimedeaIntegralis.md",
+      "sha": "b84886e92c49a17741f0e740c440464e6b6480da",
+      "size": 2059,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ArithmeticFluctuationRecovery.md",
+      "sha": "46a385ab9f64f6379de40e76f8afd38750b3e5ef",
+      "size": 1412,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/AsymptoticDensityThreshold.lean",
+      "sha": "5b3626006cc1bdc480801692fa3526d4a596207b",
+      "size": 1650,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/AUDITORIA_48210003020.json",
+      "sha": "90ff41759345cc5967b54731ad2bb27677b89973",
+      "size": 10729,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/CONCORDANTIA_DUPLEX.md",
+      "sha": "0113b84f76e14e4de2832e26c0bc3b547fdc259d",
+      "size": 3170,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/CONFLUENTIA_II142_145.md",
+      "sha": "4841f6f4b380dc68e9cea0f57ab8dab7f12bebc3",
+      "size": 2957,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/CONSOLIDATIO_MAGNA_II095_132.md",
+      "sha": "8da6ad556e3caec9a65865b23b46d6fa5a9d53a3",
+      "size": 5010,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/DYNAMICA_RESTITUTIONIS_ROBUSTA.md",
+      "sha": "17d7e7c0b7f7dabc7548f3f66cb5e5af25401a21",
+      "size": 2139,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/FIRMITAS_II138_139.md",
+      "sha": "49860bb739827d9efc3717ba05efe3e2c24874f7",
+      "size": 2407,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/FONS_PHI7.sha256",
+      "sha": "72a928f1bc05e15d0b8cf376b909f1e385e5d161",
+      "size": 105,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/RESTITUTIO_101_103_107.md",
+      "sha": "33f55eb7d170ab40fae0bb471b9ce627ced1db97",
+      "size": 706,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/RESTITUTIO_MAGNA_PHI7.md",
+      "sha": "9a705c525bc21507e5973bf3a65905a499acbfbf",
+      "size": 5029,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/RESTITUTIO_RELATIONALIS_II149_151.md",
+      "sha": "d00f46cfba5bea9be196ec4c2efb8447ec42fb2c",
+      "size": 2513,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/SHA256SUMS.snapshot",
+      "sha": "82b9d7eb986fe006f7de8f277a387b5f503ce500",
+      "size": 23328,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/SOCCULUS_M7.md",
+      "sha": "98c654ac3e7fbe2b37f03e86d7aadce405391e20",
+      "size": 1498,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/TESTIMONIUM_CI_48210003020.md",
+      "sha": "baee61499aa29b95a450f9b4009b09a82c77bc38",
+      "size": 1890,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/01_Geometria.svg",
+      "sha": "9bf43e9bdc21b4c4627778ec4325eb6fa59dddb7",
+      "size": 10245,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/02_Garganta.svg",
+      "sha": "29a136e4310cac1525632c0ded5ef71bc0e6cf67",
+      "size": 5656,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/03_Lux.svg",
+      "sha": "7ce94b17b4b140065ccb3ae8f681ab20d5fc8bd1",
+      "size": 6839,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/04_Primus.svg",
+      "sha": "0095b6468aaf767194e0ecf8972ba240b78212a6",
+      "size": 6655,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/05_Memoria.svg",
+      "sha": "213608e37b0fe17ee9014983c25a8ee1c22aab72",
+      "size": 10097,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/06_Spectrum.svg",
+      "sha": "0286cd821c7172767731b0be72e5938bab8833e4",
+      "size": 10096,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/07_Unitatis.svg",
+      "sha": "148d52b7f4af1f1eabb1d7043ebc7d16375db8cd",
+      "size": 3486,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/README.md",
+      "sha": "a19bda7f927d0e08f373ac643445bbf80e22533d",
+      "size": 568,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/Tabulae/generar_tabulae.py",
+      "sha": "a5f2232ebc588f9d03e15482615bd91f48600d3f",
+      "size": 5753,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/inventario_git.json",
+      "sha": "56b507088c11d52ea430264b9f743efca6d8054a",
+      "size": 36463,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/laboratorium.py",
+      "sha": "b9b8d59fc2d3b7a3fa475fb4d017f8520f58e5f9",
+      "size": 3368,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/resultados.json",
+      "sha": "6f56a931eb97c0b4f2440feec3799ef71e2ef642",
+      "size": 2398,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Certificatio/sigillum.py",
+      "sha": "fdf3b7b2bdb2e6fd776653074010295522fb8dc3",
+      "size": 2339,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraAudit_II055_II062.lean",
+      "sha": "b720f49fb1c8bc3b0520d932a7afdd696428596f",
+      "size": 5755,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraLaboratorium.py",
+      "sha": "2d8a801cee72792fe3a45c1129bd6080cd2f2e62",
+      "size": 2103,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/Fontes/Gradus095CrossCorrelation.lean",
+      "sha": "7b56b627a8b52acc13c0128a4c73fd0db32d85a3",
+      "size": 784,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/Fontes/Gradus096Arithmetic.lean",
+      "sha": "c564d04f48c2b546b49dd315a4d770ab79b3d1ba",
+      "size": 694,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/Fontes/Gradus097Reflection.lean",
+      "sha": "3a26c7bc24d94f43090036286ba0d1f95e5425dd",
+      "size": 467,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/Fontes/Gradus098Synthesis.lean",
+      "sha": "d42fc53fbab1e78de95c1624e1b7fd1677acc884",
+      "size": 394,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/Fontes/Gradus099Orthonormality.lean",
+      "sha": "756188d972c2a48bca11466f40b1d8dcc3ff7ea0",
+      "size": 388,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/Fontes/Gradus100SpectralMean.lean",
+      "sha": "c72b73739a5a64b9723c6cac17181fa8c986f81f",
+      "size": 859,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/II095_CorrelatioCruciata.md",
+      "sha": "94c7aa77ef2bda91f6b7a6d666d2837286c499a6",
+      "size": 477,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/II096_Arithmetica.md",
+      "sha": "a70651f29b34e318333ec08b11692966fe30daba",
+      "size": 277,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/II097_Reflexio.md",
+      "sha": "8af873f02b0763a6c43eb052b12a2f7c607f3f1d",
+      "size": 211,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/II098_Clausura.md",
+      "sha": "efbf40479ed41e42a82a6f0e02a6cf15700ba090",
+      "size": 273,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/II099_Orthonormalitas.md",
+      "sha": "7bcc428c17bd3289bb1127dd3fed6cab1b39fd38",
+      "size": 155,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/II100_Mensura.md",
+      "sha": "727ac1edd29e607b26d3b5a50996040a5d4dd5f6",
+      "size": 224,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ClausuraSpectralis/README.md",
+      "sha": "2051e75b0a96cbb2831721265bf468a9ba274f23",
+      "size": 254,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/CoerciveDefectBridge.lean",
+      "sha": "8eb9107ffe181140018a0791501472bde685c8fe",
+      "size": 2912,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/CoercivitasArithmetica.lean",
+      "sha": "878a36fdedc5af93b5a31b36595e8db103f32872",
+      "size": 1587,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/CoercivitasUniversalis.lean",
+      "sha": "940a4ea9406518249beceee3ebf916b62cf89552",
+      "size": 2378,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/CohomologiaPrimordialis.lean",
+      "sha": "a553d4035e9bcf0ac5793ef53d1ba06791bec06f",
+      "size": 684,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/CohomologiaPrimordialis.md",
+      "sha": "d72090c8d8dcded37fc522b5735ce52a42949e1d",
+      "size": 1684,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ConcordantiaDuplex.lean",
+      "sha": "7cd4a67c113f655cb3c7af52d4901e2040a0e270",
+      "size": 1775,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ConnexioCircuiris.md",
+      "sha": "be08c511aa3d2470ff08bd0aefe7f519345a4f2f",
+      "size": 2075,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ConnexioHeptadelica.lean",
+      "sha": "019fb034aa2361de57b604d2c39be5a734e86e9c",
+      "size": 1860,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ConsistentiaEtResolventia.lean",
+      "sha": "6da60d78a5185e1d9379a5375d09e90b19942a03",
+      "size": 4333,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Consolidatio_Dynamica_II078_II083.md",
+      "sha": "473ba9f862b81bb942d1790a8416a5afb7ce04e9",
+      "size": 3652,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Consolidatio_II037_II045.md",
+      "sha": "b980fede5da13793345296ba5d337368420e6198",
+      "size": 9030,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Consolidatio_II047_II050.md",
+      "sha": "697d417a6ba61a3c3de887e66a84a00513c18cda",
+      "size": 5516,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Consolidatio_II050_II054.md",
+      "sha": "fdaee5137bed90574658365b48f738b638d4db47",
+      "size": 6690,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Consolidatio_II054_II062.md",
+      "sha": "6b0104d4e69b22f6a751ee3dcbb685d6a6661802",
+      "size": 8390,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Consolidatio_II063_II078.md",
+      "sha": "14c4004b3daef03c09fc8fd3e79c94380be55a8a",
+      "size": 5493,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ConstantiaConnexionis.lean",
+      "sha": "189a7dfeacf5ccd436100c56832de8561d09551e",
+      "size": 2813,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ConstantiaPrimordialis.lean",
+      "sha": "baf4932b26c6e25be3a000406f7e57b64a0a3ce2",
+      "size": 1469,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/CurvaturaEtNumerus.lean",
+      "sha": "369da5f3596a890c1f1fa6007b71b597a92bd651",
+      "size": 2890,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/DualitasAdelica.md",
+      "sha": "b67c7bf86eadaa88fb0aa4982b82c0aff01a2ca8",
+      "size": 2723,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/EnstrophyAbsorption.lean",
+      "sha": "4da839d537d66db091dd4ae6ddede0b38fbadfb8",
+      "size": 1615,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/II090_DecadentiaErgodica.md",
+      "sha": "ae19e2bb688d3e81d6e87c5cd461b9e58b2aa0d7",
+      "size": 719,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/II091_ProjectioFinita.md",
+      "sha": "688f7133ed92eaead0be85e76f8f09209b479f35",
+      "size": 717,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/II092_ProjectioInfinita.md",
+      "sha": "f0daf4f61cc301421dd1bd6d54f90261ed9f5130",
+      "size": 986,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/II093_CommutatioIntegralis.md",
+      "sha": "78c0bcfdf31907019e173e578e73cd6c9ed3e58a",
+      "size": 991,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/II094_SynthesisErgodica.md",
+      "sha": "bf1bc579eb5b7aedf92c3d9a27dd5a637df14178",
+      "size": 1049,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/LEAN_STATUS.md",
+      "sha": "48c6bedc4bf9e79de57fcb199ecacf99832cf1f2",
+      "size": 2242,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ErgodicaUniversalis/README.md",
+      "sha": "488393c0febbbeb356b13d0f276b8d8e631864c5",
+      "size": 456,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/FibraEspectralUniversal.lean",
+      "sha": "54b0dbd05d4dd44068ae6dad163fea4f0a873045",
+      "size": 1070,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/FonsPositivitatis.md",
+      "sha": "321825f39b802f37823479968536457d6b052fee",
+      "size": 1924,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/FoundationPhi7.lean",
+      "sha": "d481d647145d16cddfa2602e2d4fef9e930ef14e",
+      "size": 2013,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/FrequentiaIpsiusPi.lean",
+      "sha": "5aa103d22942f16ebdc4739ed55279625e8c7752",
+      "size": 2702,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/FullWeilMeasureReconstruction.md",
+      "sha": "0956d4cd1d4cd5b9b010dcecb8a9f9030a7b3170",
+      "size": 2647,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeneratorScalae.md",
+      "sha": "f00f2016ba11ff6048af5abc20f735b6e33e70c8",
+      "size": 2110,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/CanalisNullus_II112_117.md",
+      "sha": "cecee3060842e27458d34eb5d87234977c4bfdee",
+      "size": 898,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus101.lean",
+      "sha": "11ff663bfccefa3a5ecd9b451d04dc6097dd83b0",
+      "size": 2477,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus102FormaQuadratica.lean",
+      "sha": "056ec84b45d74102498e3ec2e9745a0e3b9c4ac7",
+      "size": 1477,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus103.lean",
+      "sha": "5ac0ea98e72f836ea0ac1e459f03f14bf86cdbaa",
+      "size": 1545,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus104Spectralis.lean",
+      "sha": "9bc9a5ac27fd1dd191854f274010b3f5f120ef51",
+      "size": 843,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus105PotentialStructure.lean",
+      "sha": "1c859ed7696f4426dc7cf5d86d9efda2833f17fe",
+      "size": 1496,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus106Transmissio.lean",
+      "sha": "5cb3c410a52efbce441edf5155edb6ae38c30f13",
+      "size": 796,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus107NaturaSpectri.lean",
+      "sha": "4a3a40048918a03386652ec3f54bdc259e6f25f0",
+      "size": 1140,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus108.lean",
+      "sha": "05d457925dd0dea7c5189c0b20b2227a34435b01",
+      "size": 1996,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus109.lean",
+      "sha": "c5cebd1ccbe12ca45139288c4487fe129eef27e1",
+      "size": 1114,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus110.lean",
+      "sha": "db7c7c461927f7fa6dfd8d6015ce34a08d8fc985",
+      "size": 1164,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus111.lean",
+      "sha": "7cc63f58c36a0f9c2d907df9ff851d710fd6fe5a",
+      "size": 2346,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus112CanalToroidal.lean",
+      "sha": "b829e30d4771bbb0d541f450fb33f007f5e8d219",
+      "size": 2798,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus113CanalCero.lean",
+      "sha": "ff19b2c3085f0cc2503bcc791bd76913f3c16ac4",
+      "size": 2816,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus114PuenteErgodico.lean",
+      "sha": "923fcc6174667a08cd7cfc61b358e762b5671c14",
+      "size": 4490,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus115LeyConteo3D.lean",
+      "sha": "e6354339c35a9ab84bef71c9a920988cac0b756b",
+      "size": 1036,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus116CanalDistinguido.lean",
+      "sha": "caf86fc603b4a7151b387fb180c4b9fb5f66fe66",
+      "size": 2227,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus116_117.lean",
+      "sha": "84052d4f6c822bdebda64809d0f3bbad94155910",
+      "size": 1508,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/Gradus117CorrespondenciaCritica.lean",
+      "sha": "cfd34f572fae8881ca68ebc2e2baec245c285d6f",
+      "size": 2130,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/README.md",
+      "sha": "2069e8ef7d92c7507ee40e576a9d8fe0c64dbe62",
+      "size": 474,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/Fontes/STATUS_II102_107.md",
+      "sha": "781f4ee484f1c22e961722e892300e69be8743b8",
+      "size": 594,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/GeometriaAutonomaAlgebra.lean",
+      "sha": "273148f3b5c10a5bcb1297e7557e03943b6e47ef",
+      "size": 3492,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II101_Metrica.md",
+      "sha": "2a4172d02cb3b5a48d050fd48aef3f056b06c323",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II102_Forma.md",
+      "sha": "6456bbe31738ba2cfbcfac663fe0491b29cde7f6",
+      "size": 503,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II103_Laplaciana.md",
+      "sha": "3d7c72352cf7ba0aca084acb2eea9f0ab1b862ee",
+      "size": 510,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II104_Spectralis.md",
+      "sha": "8db452cfd8133325126617810a4fb595bd2426c8",
+      "size": 491,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II105_Dominium.md",
+      "sha": "4189efa0581b0cd0e1dff5e0f6da81965749bf5b",
+      "size": 604,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II106_Transmissio.md",
+      "sha": "29f11be11f7b049b28b20e1872f96b4b8981301a",
+      "size": 419,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II107_NaturaSpectri.md",
+      "sha": "43d929dd535ee2d5537310b0afec880a106c30ca",
+      "size": 421,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II108_Transmissio.md",
+      "sha": "2d91f31de924a154c08bc70fe49ad78b420ac631",
+      "size": 237,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II109_Symmetria.md",
+      "sha": "275ede6ded301b48d0c4c822af9863b14428870d",
+      "size": 384,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II110_Quantizatio.md",
+      "sha": "9603d62b4a07b339a557378d92f2dc5f3b2dff93",
+      "size": 221,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II111_Successio.md",
+      "sha": "adff1413589591d268bdd8a5f98130a6247f2c28",
+      "size": 310,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II112_DeterminatioBesseliana.md",
+      "sha": "abf5cb7a4b918414e5c1764e59f5917f87480dc8",
+      "size": 367,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II113_DuplexRamus.md",
+      "sha": "5a48bb61ef7cb8f4312fa21d87a11ea9ee7da7d8",
+      "size": 412,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II114_ObstructioArithmetica.md",
+      "sha": "1cb516dba99c1802fb491b103b5be007647635ff",
+      "size": 248,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/II115_NumeratioGeometrica.md",
+      "sha": "4e51c831b73121d7d75eebff6ebe40b2696dce46",
+      "size": 605,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/LexNumerationis_II116_117.md",
+      "sha": "e9d8410c655987488bd9ce880d29511a2494c7ed",
+      "size": 2011,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GeometriaAutonoma/README.md",
+      "sha": "b456de701467f0c2339e233aacd685065155dba7",
+      "size": 769,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GlobalSpectralDensityPositivity.lean",
+      "sha": "cd51f6a1808c0291267e1b672d754fd1cc49eaa3",
+      "size": 1494,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus078Resolventia.lean",
+      "sha": "be13658fc895315386f82777b44ca476fee6d83f",
+      "size": 1593,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus079Cayley.lean",
+      "sha": "32dc8d5139dd62f73cfcd758c0a8756e1861a4f7",
+      "size": 2176,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus080Synthesis.lean",
+      "sha": "8977310c7bd641f1b303546439d9f8266ec3da31",
+      "size": 470,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus081Temporal.lean",
+      "sha": "9d42e968cdac6fcb97c0e82572c0f5e10b8875f9",
+      "size": 1536,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus082Generator.lean",
+      "sha": "d37b45c31bbebec29c41167086c9081940dc4c2c",
+      "size": 872,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus083Derivata.lean",
+      "sha": "9108b98d88952ba4ebcf1a7be8a36b1547cafc4e",
+      "size": 783,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus084Domain.lean",
+      "sha": "3e81011121ae889c3719d1ba5536256e2f3fac17",
+      "size": 581,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus084Spectral.lean",
+      "sha": "d8cf494597e69f48b927d99dffe99ca8686b3c34",
+      "size": 1838,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus085Weights.lean",
+      "sha": "9d0b98a149d1252a056bb1f2322ff2b73b70d948",
+      "size": 921,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus086Series.lean",
+      "sha": "22db16305bef4d070c714bd48e7b279042d166b0",
+      "size": 584,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus087State.lean",
+      "sha": "8d259e3167147935aa7ff4a086bbf5e43e247f7a",
+      "size": 638,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus088Correlation.lean",
+      "sha": "e7961ad05f92bfa1493032d35a203aa260adf20b",
+      "size": 607,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus089Mean.lean",
+      "sha": "ceb74f4fafa1b51d022b811d189a1bf9f593e14f",
+      "size": 1236,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus090Ergodic.lean",
+      "sha": "4a8ff9cdf6fa632a287b12c28a6a0bbc04091dd9",
+      "size": 1261,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus090ErgodicIntegral.lean",
+      "sha": "24ac09a35c9d304e4745adc08d77d434516c6136",
+      "size": 3270,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus091FiniteErgodic.lean",
+      "sha": "5c21ee59c7012397e3b4b18beaa4928f5bfd0e00",
+      "size": 1445,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus092InfiniteErgodic.lean",
+      "sha": "80dad243e9b0a80aefa2ccb28a787587157e9e6f",
+      "size": 3537,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus093IntegralSeries.lean",
+      "sha": "afc7e6e0347194e6e997d9a678f825aeaccaf665",
+      "size": 2060,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus094ErgodicSynthesis.lean",
+      "sha": "8336c51277d7dc9cfaf41e2fc53b23d57c6323fd",
+      "size": 3157,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus136ConfluentiaMagna.lean",
+      "sha": "625e0b251ef963eadc4734189ea4fca98a35b09b",
+      "size": 1933,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus137HolonomiaTriangular.lean",
+      "sha": "0019abd82124b841783800e3e9fc2cce26ada0ce",
+      "size": 920,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus138ReciprocidadNucleo.lean",
+      "sha": "0133d5ab033baded06ca58e30c189a48c431b1c1",
+      "size": 1584,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus139EstabilidadTolerancia.lean",
+      "sha": "149921e5e4bcd36d20e985f5b36a67263a35ea63",
+      "size": 1842,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus140PuenteContinuo.lean",
+      "sha": "c5ba0d4186461fcf287b276ad460e73a5aed41c0",
+      "size": 997,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus141AcumulacionDiscretizacion.lean",
+      "sha": "6e0d4a346013405d053d7a72268fe4cd32376702",
+      "size": 2215,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus142CotasLocales.lean",
+      "sha": "d818debd8f93fcd8853c943e7a2aadcbb0f969e9",
+      "size": 948,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus143RefinamientoParticiones.lean",
+      "sha": "65fcb2edd823d45c3f98d30e244a001e8faa3d17",
+      "size": 1283,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus144ConfluentiaProyectiva.lean",
+      "sha": "7ddfae1527ca5715b7dece32c10e25a8cc2525f9",
+      "size": 1192,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus145DisipacionProyectiva.lean",
+      "sha": "2aeb57d8085f1d7d254ee1a84985c28355ca178d",
+      "size": 909,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus147PropiedadFisicaCoherencia.lean",
+      "sha": "d7d50921bd6faacf1a93e12bdea0ffd6d8d4257c",
+      "size": 1296,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus148DinamicaAcopladaQuinceCiclos.lean",
+      "sha": "b0ca00edce96f72ea997a7be22788cb552dec531",
+      "size": 1746,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus149MatrizRelacionalK7.lean",
+      "sha": "84796dd3755dcf8537368a926516f20aedd4b776",
+      "size": 2513,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus150OperadorPonderadoPhi7.lean",
+      "sha": "db2f8a2e304e6a49ff9fd77a3ed2799ebbceee74",
+      "size": 1339,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Gradus151EscalamientoMarOlaRelajacion.lean",
+      "sha": "3e4766075815f585bb8a8ee1b12ac949ae0aa17c",
+      "size": 2344,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II078_ResolventiaContractiva.md",
+      "sha": "bc3be916fd62bbb21d1ce2f13b911c9d72653fad",
+      "size": 1117,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II079_UnitasCayley.md",
+      "sha": "5afb614fcc8ad4ab9305b125917740047474a15d",
+      "size": 1062,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II080_SynthesisDiagonalis.md",
+      "sha": "933792fa7cadd8c636710e5d534d5c46cd948a16",
+      "size": 1421,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II081_GrupoUnitario.md",
+      "sha": "72a7367416ea6b71f570e0c1f6e0f2bd4d6ba1a7",
+      "size": 1075,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II082_GeneratorCoordinate.md",
+      "sha": "85399484f77ad4b3a4688b9114287a826c30e595",
+      "size": 807,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II083_DerivataFortis.md",
+      "sha": "f4ddf12d475892effc372966e074afd807ccef3b",
+      "size": 1166,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/II084_IdentitasGeneratoris.md",
+      "sha": "fea5775389c3c3219aab7932147cb3de760d02d4",
+      "size": 864,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/LEAN_STATUS.md",
+      "sha": "e47a24d67014f678cb7742a4beb139e13d66ff23",
+      "size": 1094,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/GradusDynamica/README.md",
+      "sha": "8d31f27dd25695696d7e00f518d99203e6c4ecb8",
+      "size": 776,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/HierarchiaGeometrica.lean",
+      "sha": "2001e0735ab00ab7c5cad01d36501128e21f196a",
+      "size": 3577,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/IndependentiaArithmetica.lean",
+      "sha": "e8c145ab17c793a233e79a53f76a12fc0a992316",
+      "size": 1713,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/InvariantiaScalae.lean",
+      "sha": "635536cdeeab84288291eeb6a6a37683801d0520",
+      "size": 2732,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/Laboratorium_II067_II078.py",
+      "sha": "5d27183430d315f2f25b2e934840fdb850614526",
+      "size": 2212,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LefschetzDynamica.lean",
+      "sha": "b2b366c71af614e53c2d9ad7bd7e3bd213618a89",
+      "size": 1289,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LefschetzDynamica.md",
+      "sha": "31a6432c55ad73c0c255f9f0e8c485629434d80b",
+      "size": 1726,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LexUnicaCoerciveForm.md",
+      "sha": "a3946f6f44bc799c308dfa047ba3a579e1c01408",
+      "size": 2386,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LiNeckCriterion.lean",
+      "sha": "7d2e9cc5028227b188a2fcbae8dca43d2c40fa21",
+      "size": 1258,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LocalisatioCohomologica.lean",
+      "sha": "ad1e6a307affb8e088e722a8a679717525e3eaf9",
+      "size": 1698,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LocalitasAdUniversalitatem.lean",
+      "sha": "63ade3389ba910903ad5bb392eecd7742f4e6db0",
+      "size": 2690,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus118LuxNulla.lean",
+      "sha": "0928558572451d0a0099828ff0602dca6186e7a7",
+      "size": 1654,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus119Multiplicativitas.lean",
+      "sha": "9fc7eacdfb48de215f3bea10d4cc04e0d097c75c",
+      "size": 2245,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus119NonCircularitatis.lean",
+      "sha": "1ec4abe4a41713b630fb276ae5721d572f9d3e7d",
+      "size": 1539,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus120LuxInMotu.lean",
+      "sha": "1e981e5724b9d0750f8889fbc62e622a7d6fc1b0",
+      "size": 2125,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus121LuxPrimordialis.lean",
+      "sha": "6a27867242ec18f995aa118923c7c5573600cc8e",
+      "size": 1661,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus122Resolvente.lean",
+      "sha": "7b7a0d23e2199b2757a27dc5e04055378f5340af",
+      "size": 2218,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus123Altitudines.lean",
+      "sha": "4b3757c3164ba01edd8fad63a8f5d405c4b59575",
+      "size": 1720,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus123MemoriaRepetitionis.lean",
+      "sha": "896323aea29b87e5b44d79a64d998aa4b6fd9543",
+      "size": 1846,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus124Interferentia.lean",
+      "sha": "90363460334701d4a035f627050daa1b74c17eec",
+      "size": 2844,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus125Necessitas.lean",
+      "sha": "32fac1e68e1006b4f22ab789dc9ed80f2b927b13",
+      "size": 1296,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus126NucleoTraza.lean",
+      "sha": "515e47b29bfa1247d3e00a33891a04c9051ce2e5",
+      "size": 2342,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus127PositivitasLucis.lean",
+      "sha": "a32015de6209545c5272e2a86c557edaa2a1c337",
+      "size": 1821,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus127SpectrumUnitatis.lean",
+      "sha": "20824280d8779a644e056ec36c9115a5e80a2bb7",
+      "size": 1836,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus128FormaDiagonal.lean",
+      "sha": "b043c296265ca1af1025880d64ee6a9b9e172151",
+      "size": 1407,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/Fontes/Gradus129_131EnergiaArchimedeana.lean",
+      "sha": "b32dc45290b900ef7c3b00ef37445e4a771e5149",
+      "size": 2211,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II118_LuxNulla.md",
+      "sha": "0ea4eb5f59b92b2007ec47e4d36c2385433fa4d0",
+      "size": 493,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II119_Multiplicativitas.md",
+      "sha": "28d5e860736778dfe3553e132773d20e94bf6861",
+      "size": 253,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II120_LuxInMotu.md",
+      "sha": "cccc848df7999e0742ddc084f281ae70d9fb4176",
+      "size": 346,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II121_LuxPrimordialis.md",
+      "sha": "d09cc2ccc41cd77b90f252d79d2f56cfcc68f11b",
+      "size": 343,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II122_Resolvens.md",
+      "sha": "76f539dc52450f72e56bc0dba63b41e8d5854b3d",
+      "size": 330,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II123_Altitudines.md",
+      "sha": "6dea331b2c5e0096d10cd25baedab41aa071028d",
+      "size": 345,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II124_Interferentia.md",
+      "sha": "463d5d8cc33b95efe79ecfeecad4087767164bf3",
+      "size": 363,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II125_Necessitas.md",
+      "sha": "4e783bbaf2ca558a1e9a69b3a2891e845d2c16f1",
+      "size": 401,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II126_WeilGuinand.md",
+      "sha": "8c5e534574f709058afbe6e75196e78907404635",
+      "size": 611,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II127_Positivitas.md",
+      "sha": "d0379f127b0471ca6a6d285ccabd41053d3673df",
+      "size": 464,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II128_FormaHermitiana.md",
+      "sha": "4f3b1cbc6fcbdf43603b6fbd00b8429b8741d7c7",
+      "size": 395,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II129_Operatrix.md",
+      "sha": "657266b1ef4c05b134b758e25a9649e78fe3232f",
+      "size": 330,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II130_EnergiaArchimedeana.md",
+      "sha": "0f5d74b4ad20516634c0a0a7135ed9d40a718a3c",
+      "size": 455,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II131_Equatio.md",
+      "sha": "5d6d0aaf517538ffe2d9e7c0a18f6d518e12525b",
+      "size": 449,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/II132_Dominatio.md",
+      "sha": "2f92cb67105ee1462561a7773e3c067265a3cc1f",
+      "size": 411,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/INTEGRITAS.md",
+      "sha": "ea1dc847c20a773362c1d7ea3eca777d04b28188",
+      "size": 842,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/LuxUnitatis/README.md",
+      "sha": "53dd70c82eae59555725c79b3bdc79ba4a4cf7c8",
+      "size": 390,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II084_IdentitasSpectralis.md",
+      "sha": "267c8215dd3427039c467ca184feb8be1e41c481",
+      "size": 1258,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II085_PonderaPositiva.md",
+      "sha": "eefc3d34571ddcf83ab832902878d9d413e33b94",
+      "size": 759,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II086_SeriesSpectralis.md",
+      "sha": "1716c29fdd207bbad2d907dab5b73545b64a7c13",
+      "size": 836,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II087_NormaStatus.md",
+      "sha": "23665e6fdc23f52f73fdcb1e7ebdc77e848d12be",
+      "size": 749,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II088_EnlaceSpectralis.md",
+      "sha": "737539c1b34fa62fc3ef12ece59c5575054699ba",
+      "size": 962,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II089_MediumTemporale.md",
+      "sha": "981402d156f20a9faede1a074cd1833e91be8025",
+      "size": 834,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/II090_ProjectioErgodica.md",
+      "sha": "73a5d4381644bbc08238238b6cc460fe9e594699",
+      "size": 1235,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/LEAN_STATUS.md",
+      "sha": "6a616b448dd037965cb262c05e7cb4416053a913",
+      "size": 2360,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MemoriaSpectralis/README.md",
+      "sha": "1786aecf17887082d964d02de99576949dbbd0ce",
+      "size": 659,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MonodromiaAdelica.lean",
+      "sha": "33548c2020d95c98cdc11ad80628082ef11bc412",
+      "size": 1222,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/MonodromiaAdelica.md",
+      "sha": "11955a8d073b1e76aecc81dab3f10177d543d667",
+      "size": 1052,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/OrigoActionis.lean",
+      "sha": "a6ee33d14b7d5b0ec836a17677b2be36ec0a74ce",
+      "size": 2949,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/PrimeCombParity.lean",
+      "sha": "0b7f2311b386fb4c434e2661cabecac220cf89e0",
+      "size": 1372,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/PrincipiaCircuirisUnified.lean",
+      "sha": "25183a242672fb339c8e7fa970d35a5a16e8f9e2",
+      "size": 2645,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/PureGeometricFrequencyPrediction.lean",
+      "sha": "21fda6e02c9d0a72a332a351866b3c2cb6959eb1",
+      "size": 2461,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/QuantumGeometriae.lean",
+      "sha": "d452bb7796eeb06cffd11e1a3119bd1211af2ed3",
+      "size": 2979,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/README.md",
+      "sha": "dbe65c3e885a7a46436bac7c58865247c780175c",
+      "size": 1586,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/RestitutioMetrica.lean",
+      "sha": "f4f9c905eca4b866b618e2f5d7ebf30480644dea",
+      "size": 986,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/RestitutioMetrica.md",
+      "sha": "51d08dabdd09a04c31cfba8ddb7b1fd3c85d4f34",
+      "size": 1468,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ScaleInvarianceAndSpectralSelection.lean",
+      "sha": "2db71406e4e17c204bc48c94c586a260ba1844e2",
+      "size": 2652,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/SelectioSpectralis.md",
+      "sha": "c0c816fcda1a4222b5a7fc6b6da3b03153cb610c",
+      "size": 2305,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/SocculusM7.lean",
+      "sha": "1c389249ebbdf5a2b36f00d23fd5f1dd9ace2f58",
+      "size": 1763,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/SolutioBesseliana.md",
+      "sha": "a030bdd80aaf81cad67faa7f80b1aca95e02e9cb",
+      "size": 2222,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/ThomusUniversalis.lean",
+      "sha": "600a6da29c69f89ca75525a7213f3bcd5b1f4673",
+      "size": 1935,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/TripartiteIdentity.lean",
+      "sha": "c8c2328539d4aa881c0bc7174d1009e91c089559",
+      "size": 1123,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/VariationalPrimeCombAudit.md",
+      "sha": "a57c080851b15a8d4b883dc675109519418718b2",
+      "size": 2746,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/VolumenEtVestigium.md",
+      "sha": "1e8f826ea939869782f6f06956376c74d9c738cd",
+      "size": 1811,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/WeilPairPositivity.lean",
+      "sha": "05f143861900715804e0b0b6864f96b35d63c08a",
+      "size": 1347,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/circuiris_lab.py",
+      "sha": "ef133136b82b7e16266faaa36e9c562b493e4152",
+      "size": 3065,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/pruebas_II067_II078.txt",
+      "sha": "eab2caaf96b36f2f8f64d812880b5f66addace85",
+      "size": 621,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/resultados_II067_II078.json",
+      "sha": "bce722b9aee43cf7dcd1003221de14ecda371ee3",
+      "size": 556,
+      "mode": "100644"
+    },
+    {
+      "path": "Universalitas/test_circuiris_lab.py",
+      "sha": "d899d1586ede646e1eea5a670705ece1dcb04256",
+      "size": 2665,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/CodigoTriangularK7_35_15_5.lean",
+      "sha": "dc740b140c7e286edd0f6f97cbe8e5d8f6ceedd9",
+      "size": 19834,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/CodigoTriangularK7_35_15_5_original.lean",
+      "sha": "ff338234be55f2ecd6a185f94674832d311dad28",
+      "size": 9874,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/Fourier7.lean",
+      "sha": "3753de5bb7bf57eaecf15ed8a29a4444f2caf556",
+      "size": 9691,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/Hito_Rigiditatis_K7.lean",
+      "sha": "17593defd7448c274acebc9b1cf3a0b58b3f1508",
+      "size": 8826,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/Hito_Rigiditatis_K7_original.lean",
+      "sha": "e4beeaf9a12b5ceb2504f42aa8144ee6b5627040",
+      "size": 2464,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/MensaCedrina.lean",
+      "sha": "b582123dd0a23b7b8997e1957a0567a72cba17aa",
+      "size": 4368,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/ReductioAnalytica.lean",
+      "sha": "608f09083c6867610479bc4a77081a2b38dfc1e2",
+      "size": 1363,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/Rigiditatis.lean",
+      "sha": "ec5d773c71c61765d44db390bdf3e9d004e67e9d",
+      "size": 102,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/audit_axioms.py",
+      "sha": "a7ebd468fa5376a3af88900c1133e4b04988b9cf",
+      "size": 2581,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/revision1/CodigoTriangularK7_35_15_5.lean",
+      "sha": "9fa70b167baa8ab2319d4072e2da4ac6e637e561",
+      "size": 19892,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/revision1/Fourier7.lean",
+      "sha": "54ae9393e6b8fc0eb7ca7ca3aea4d21afb0cfaaf",
+      "size": 9834,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/revision1/HitoStructural.lean",
+      "sha": "58e0d2fd4c7c998b83bc5572b7b3b4db946b7e8d",
+      "size": 10422,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/revision1/Hito_Rigiditatis_K7.lean",
+      "sha": "ce0636bd7ee64d15c4ba44610a94f5878c0c7b8a",
+      "size": 21339,
+      "mode": "100644"
+    },
+    {
+      "path": "archive/Rigiditatis/revision1/RelatioProjector.lean",
+      "sha": "6c16f0ef9b59f0cff72709293d35d3898e58bf12",
+      "size": 2266,
+      "mode": "100644"
+    },
+    {
+      "path": "assets/circuiris_geometria.svg",
+      "sha": "f03554bffaca3977c196af54aca077849317dbc3",
+      "size": 8831,
+      "mode": "100644"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha": "0f26592ca13b887648e7156929c66a618ce094a6",
+      "size": 208,
+      "mode": "100644"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "size": 25,
+      "mode": "100644"
+    }
+  ]
+}
