@@ -1,0 +1,104 @@
+{
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0"
+  },
+  "tests": {
+    "metric_-3": {
+      "error": 6.661338147750939e-16,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "metric_0": {
+      "error": 0,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "metric_2": {
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "log_phase": {
+      "error": 8.968100940422724e-16,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "euler_neumann": {
+      "error": 1.5700924586837752e-16,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "euler_log_derivative": {
+      "error": 2.3714374201337736e-16,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "digamma_0": {
+      "error": 0,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    "digamma_1": {
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    "digamma_7": {
+      "error": 2.003672783246202e-9,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    "digamma_30": {
+      "error": 6.984036460266907e-9,
+      "tolerance": 1e-8,
+      "pass": true
+    },
+    "archimedean_plancherel": {
+      "error": 2.1760371282653068e-14,
+      "tolerance": 1e-9,
+      "pass": true
+    },
+    "gaussian_prime_cutoff": {
+      "error": 2.9034285198292764e-8,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    "bessel_dirichlet_0": {
+      "error": 1.3124550865108636e-19,
+      "tolerance": 1e-12,
+      "pass": true,
+      "gamma": 2.2127421118363615
+    },
+    "bessel_dirichlet_1": {
+      "error": 2.5130364041062832e-20,
+      "tolerance": 1e-12,
+      "pass": true,
+      "gamma": 3.166252851623252
+    },
+    "bessel_dirichlet_2": {
+      "error": 2.0790400672433023e-21,
+      "tolerance": 1e-12,
+      "pass": true,
+      "gamma": 3.9734162105414343
+    },
+    "radial_action": {
+      "error": 1.0800249583553523e-12,
+      "tolerance": 1e-8,
+      "pass": true
+    }
+  },
+  "passed": 16,
+  "total": 16,
+  "gaussian_weil": {
+    "polar": 9.103503177874988,
+    "diagonal": -5.3721834192256654,
+    "continuous": 1.88822566076243,
+    "prime_cutoff_100000": 5.619545419411274,
+    "Q_truncated": 4.778399897986674e-13,
+    "cutoff_difference": 2.9034285198292764e-8,
+    "warning": "single Gaussian, finite prime cutoff, numerical not certification or RH proof"
+  }
+}
