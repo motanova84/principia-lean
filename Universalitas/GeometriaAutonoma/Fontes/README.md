@@ -1,0 +1,2 @@
+# Certificatio fontium — lote 1
+Fuentes individuales II.101, 103, 108, 109, 110, 111. Se preservan declaraciones y cuerpos de prueba, abreviando comentarios. No son copias byte a byte. II.111 elimina el lema local h_arg incorrecto (duplicaba k*pi), conserva h_arg2. Compilación y auditoría de axiomas pendientes. No se importan en el módulo raíz hasta validación. Restan II.102,104,105–107,112–115 y recuperación II.095–100. Autor: José Manuel Mota Burruezo.
