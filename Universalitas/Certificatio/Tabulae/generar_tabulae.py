@@ -14,7 +14,7 @@ GRAY="#768594"
 PHI=(1+sqrt(5))/2
 
 def text(x,y,s,size=18,anchor="start"):
-    return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}">{escape(s)}</text>'
+    return f'<text x="{x:.3f}" y="{y:.3f}" font-size="{size}" text-anchor="{anchor}">{escape(s)}</text>'
 
 def line(x,y,X,Y,color=GRAY,width=1):
     return f'<line x1="{x:.3f}" y1="{y:.3f}" x2="{X:.3f}" y2="{Y:.3f}" stroke="{color}" stroke-width="{width}"/>'
@@ -46,10 +46,10 @@ def axes(xmin,xmax,ymax,xlabel,ylabel):
     body=line(100,480,900,480)+line(100,480,100,170)
     for i in range(6):
         x=xmin+(xmax-xmin)*i/5
-        body+=line(X(x),480,X(x),486)+text(X(x),505,f"{x:.2g}",13,"middle")
+        body+=line(X(x),480,X(x),486)+text(X(x),505,f"{x:.2f}",13,"middle")
     for i in range(5):
         y=ymax*i/4
-        body+=line(94,Y(y),100,Y(y))+text(88,Y(y)+4,f"{y:.3g}",13,"end")
+        body+=line(94,Y(y),100,Y(y))+text(88,Y(y)+4,f"{y:.2f}",13,"end")
     return body+text(500,530,xlabel,16,"middle")+text(105,158,ylabel,16),X,Y
 
 def prime(p):
@@ -60,7 +60,7 @@ def plates():
     b,X,Y=axes(-2,4,5,"v","Escalas transversales")
     b+=plot(lambda v:exp(-v/2),-2,4,X,Y)
     b+=plot(lambda v:PHI*exp(-v/2),-2,4,X,Y,TEAL)
-    b+=text(650,190,"e⁻ᵛᐟ² (oro)",18)+text(650,220,"Φe⁻ᵛᐟ² (turquesa)",18)
+    b+=text(650,190,"exp(-v/2) (oro)",18)+text(650,220,"Φ exp(-v/2) (turquesa)",18)
     out["01_Geometria.svg"]=frame("I · GEOMETRIA",b,"Escala vertical común; densidad de volumen Φe⁻ᵛ.")
     b,X,Y=axes(0,4,60,"v","Potencial V")
     b+=plot(lambda v:.25+exp(v),0,4,X,Y)+plot(lambda v:.25,0,4,X,Y,TEAL)
@@ -83,7 +83,7 @@ def plates():
     b,X,Y=axes(-5,5,2,"v","Autocorrelación y energía")
     b+=plot(lambda v:exp(-v*v/4),-5,5,X,Y)
     b+=plot(lambda v:2*(1-exp(-v*v/4)),-5,5,X,Y,TEAL)
-    b+=text(640,240,"K (oro); 2(1−K) (turquesa)",16)
+    b+=text(500,145,"K (oro); 2(1−K) (turquesa)",16)
     out["05_Memoria.svg"]=frame("V · MEMORIA",b,"Gaussiana normalizada; ambas curvas en la misma escala.")
     b,X,Y=axes(0,100,35,"T","Conteo")
     # Exact staircase for positive half-integer DN frequencies, L=1.
@@ -95,7 +95,7 @@ def plates():
         prev=edge
     b+=line(X(prev),Y(floor(100/pi+.5)),X(100),Y(floor(100/pi+.5)),GOLD,2)
     b+=plot(lambda t:t/(2*pi)*(log(t/(2*pi))-1),20,100,X,Y,TEAL)
-    b+=text(130,190,"DN, L=1 (oro); término principal de Riemann (turquesa)",16)
+    b+=text(130,140,"DN, L=1 (oro); término principal de Riemann (turquesa)",16)
     out["06_Spectrum.svg"]=frame("VI · SPECTRUM",b,"Comparación con asíntota, no conteo observado de ceros.")
     nodes=["LUX","LOGOS","PRIMUS","MEMORIA","RELATIO","SPECTRUM","UNITATIS"]
     points=[(500+155*cos(-pi/2+i*2*pi/7),330+155*sin(-pi/2+i*2*pi/7)) for i in range(7)]
@@ -106,7 +106,7 @@ def plates():
     for i,(x,y) in enumerate(points):
         angle=-pi/2+i*2*pi/7
         b+=circle(x,y,23,TEAL if i<5 else GOLD)
-        b+=f'<text x="{x}" y="{y+6}" fill="#101b29" font-size="16" text-anchor="middle">{i+1}</text>'
+        b+=f'<text x="{x:.3f}" y="{y+6:.3f}" fill="#101b29" font-size="16" text-anchor="middle">{i+1}</text>'
         b+=text(500+225*cos(angle),330+190*sin(angle),nodes[i],16,"middle")
     b+=circle(500,330,43,"#203044")+text(500,326,"Q_W",25,"middle")+text(500,350,"≥ 0 ?",18,"middle")
     out["07_Unitatis.svg"]=frame("VII · UNITATIS",b,"Esquema de 7 nodos y 21 relaciones; positividad universal abierta.")
