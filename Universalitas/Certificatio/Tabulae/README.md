@@ -1,0 +1,2 @@
+# Tabulae Soberanae
+Siete SVG originales construidos programáticamente desde las ecuaciones, sin recursos gráficos externos. Parámetros ilustrativos: A=1, L=1, v normalizado; f0 y Psi_ref son referencias del proyecto. Las láminas no acreditan RH ni validación física. Las escalas verticales en 01 y 05 son distintas y se deben leer por sus fórmulas. 06 compara conteo exacto de cavidad con término principal asintótico, no ceros observados. 07 es conceptual. Fuente de las curvas: ecuaciones inscritas en cada SVG; generador reproducible separado pendiente. 
