@@ -1,0 +1,7 @@
+QCAL-P008-2026-003
+Declared date: 2026-12-09
+Algorithm: SHA-256 of exact private SHA256SUMS bytes including random nonce file.
+Commitment: 090885e9ccf5749dfba2fef6f32ae37ea5e6c820994cf8ba29c817efed82785e
+Parent: fcf821f61014bf15aae58b1e04c4a1b6b3dee8e0f9d8f0216eae507c6effc5ab
+Manifest entries: 11
+Internal research preregistration only. No official patent filing, qualified timestamp, patentability or inventorship determination. Underlying dossier and nonce remain reserved. Existing license grants unchanged.
