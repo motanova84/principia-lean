@@ -1,0 +1,13 @@
+{
+  "origin": "SYNTHETIC_MOCK_FIXTURES",
+  "checks": {
+    "inverse_link_pass": true,
+    "noninverse_link_rejected": true,
+    "raw_rank_and_small_N": true,
+    "duplicate_raw_rejected": true,
+    "tamper_rejected": true
+  },
+  "passed": 5,
+  "rank_example": 0.25,
+  "adjusted_example": 1
+}

@@ -1,0 +1,272 @@
+{
+  "origin": "SYNTHETIC",
+  "checks": {
+    "gram_polynomial": true,
+    "node_phase_closure": true,
+    "independent_link_defect": true,
+    "allan_constant": true,
+    "allan_alternating": true,
+    "uncertainty": true,
+    "reject_non_psd": true
+  },
+  "passed": 7,
+  "link_example": {
+    "cycles": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        1,
+        6,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        2,
+        5,
+        0
+      ],
+      [
+        0,
+        2,
+        6,
+        0
+      ],
+      [
+        0,
+        3,
+        4,
+        0
+      ],
+      [
+        0,
+        3,
+        5,
+        0
+      ],
+      [
+        0,
+        3,
+        6,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        4,
+        6,
+        0
+      ],
+      [
+        0,
+        5,
+        6,
+        0
+      ]
+    ],
+    "phase_rad": [
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "defect": 0.0006644474052919457,
+    "psi_cycle": 0.9993355525947081,
+    "status": "LINK_PHASES_UNVERIFIED",
+    "warning": "Pairwise node phase differences alone yield trivial closure; independent link measurements and calibration required."
+  },
+  "allan_example": [
+    {
+      "tau_s": 1,
+      "adev": 9.947519850782186e-07,
+      "overlapping_terms": 4095
+    },
+    {
+      "tau_s": 2,
+      "adev": 6.984343636930195e-07,
+      "overlapping_terms": 4093
+    },
+    {
+      "tau_s": 3,
+      "adev": 5.811647828272655e-07,
+      "overlapping_terms": 4091
+    },
+    {
+      "tau_s": 4,
+      "adev": 5.002152515877801e-07,
+      "overlapping_terms": 4089
+    },
+    {
+      "tau_s": 6,
+      "adev": 4.1284733995768206e-07,
+      "overlapping_terms": 4085
+    },
+    {
+      "tau_s": 8,
+      "adev": 3.593050042476548e-07,
+      "overlapping_terms": 4081
+    },
+    {
+      "tau_s": 10,
+      "adev": 3.1798563467191005e-07,
+      "overlapping_terms": 4077
+    },
+    {
+      "tau_s": 13,
+      "adev": 2.805558130297226e-07,
+      "overlapping_terms": 4071
+    },
+    {
+      "tau_s": 18,
+      "adev": 2.440005294175726e-07,
+      "overlapping_terms": 4061
+    },
+    {
+      "tau_s": 23,
+      "adev": 2.180401513808631e-07,
+      "overlapping_terms": 4051
+    },
+    {
+      "tau_s": 30,
+      "adev": 1.888560513801926e-07,
+      "overlapping_terms": 4037
+    },
+    {
+      "tau_s": 39,
+      "adev": 1.6494802395474553e-07,
+      "overlapping_terms": 4019
+    },
+    {
+      "tau_s": 51,
+      "adev": 1.4524692623099335e-07,
+      "overlapping_terms": 3995
+    },
+    {
+      "tau_s": 67,
+      "adev": 1.275985502012194e-07,
+      "overlapping_terms": 3963
+    },
+    {
+      "tau_s": 87,
+      "adev": 1.0708670825936907e-07,
+      "overlapping_terms": 3923
+    },
+    {
+      "tau_s": 113,
+      "adev": 9.293942582428787e-08,
+      "overlapping_terms": 3871
+    },
+    {
+      "tau_s": 147,
+      "adev": 8.435224898958147e-08,
+      "overlapping_terms": 3803
+    },
+    {
+      "tau_s": 192,
+      "adev": 7.869056805911644e-08,
+      "overlapping_terms": 3713
+    },
+    {
+      "tau_s": 249,
+      "adev": 6.899528301511607e-08,
+      "overlapping_terms": 3599
+    },
+    {
+      "tau_s": 325,
+      "adev": 5.4201967935982336e-08,
+      "overlapping_terms": 3447
+    },
+    {
+      "tau_s": 422,
+      "adev": 4.33570253438037e-08,
+      "overlapping_terms": 3253
+    },
+    {
+      "tau_s": 550,
+      "adev": 3.1783686265578275e-08,
+      "overlapping_terms": 2997
+    },
+    {
+      "tau_s": 715,
+      "adev": 2.5807245954492725e-08,
+      "overlapping_terms": 2667
+    },
+    {
+      "tau_s": 930,
+      "adev": 1.7730620837403542e-08,
+      "overlapping_terms": 2237
+    },
+    {
+      "tau_s": 1210,
+      "adev": 1.9290902926717733e-08,
+      "overlapping_terms": 1677
+    },
+    {
+      "tau_s": 1574,
+      "adev": 1.5078315671520596e-08,
+      "overlapping_terms": 949
+    },
+    {
+      "tau_s": 2048,
+      "adev": 5.09133787298451e-09,
+      "overlapping_terms": 1
+    }
+  ],
+  "budget_example": {
+    "corrected_hz": 141.7001,
+    "standard_uncertainty_hz": 0.001424808379516351,
+    "expanded_uncertainty_hz": 0.002849616759032702,
+    "coverage_factor": 2,
+    "status": "CALCULATION_ONLY"
+  }
+}
