@@ -1,0 +1,2 @@
+# II.118 — Lux nulla
+La métrica espacial es positiva, sin geodésicas nulas no triviales. Extensión ultrastática propuesta: dS²=-c²dt²+g. En unidades compatibles, radial dv/dt=±c, v=ln x, x(t)=x0 exp(±ct). t es tiempo coordenado, no propio. Distancia radial |ln(q/p)|, desplazamiento firmado ln(q/p). Nodos p incorporados al modelo, no derivados de la métrica. Peso e^(-v/2) es raíz de densidad relativa, no atenuación física demostrada. e^(-s ln p)=p^-sigma exp(-i gamma ln p).

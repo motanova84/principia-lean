@@ -1,0 +1,2 @@
+# II.127 — Positivitas
+Variante autor: suma de tres reales no negativos es no negativa; no prueba positividad del funcional real cuyo término primo lleva signo menos. Variante Positivitas Lucis: a en C_c^infty(R), a*(v)=conj a(-v), K=a*a*, K(0)=||a||², |K(v)|<=K(0), Fourier K=|Fourier a|² sobre R. En C, F(z)conj(F(conj z)) no es módulo cuadrado. Si supp a subset [-L,L], supp K subset [-2L,2L]; solo p^r<=exp(2L) contribuyen. No presuponer alturas reales.
