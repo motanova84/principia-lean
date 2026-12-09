@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the project and the exact revision used."
+title: "Principia — QCAL"
+type: software
+authors:
+  - family-names: "Mota Burruezo"
+    given-names: "José Manuel"
+    orcid: "https://orcid.org/0009-0002-1923-0773"
+repository-code: "https://github.com/motanova84/principia-lean"
+license: Apache-2.0
+abstract: "Research software and mathematical formalizations for the QCAL framework. Citation does not imply experimental validation or certification of all proofs."
+keywords:
+  - QCAL
+  - Lean
+  - mathematical formalization
+  - reproducible research
+  - spectral analysis
