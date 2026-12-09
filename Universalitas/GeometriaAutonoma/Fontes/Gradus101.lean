@@ -16,21 +16,17 @@ theorem determinante_metrico_y_positividad (v : ℝ) :
     0 < Real.sqrt (detG Real.goldenRatio v) := by
   have h_det : detG Real.goldenRatio v = Real.goldenRatio ^ 2 * Real.exp (-2 * v) := by
     unfold detG g_uu g_vv g_zz
-    have hexp : Real.exp (-v) * (Real.goldenRatio ^ 2 * Real.exp (-v)) =
-        Real.goldenRatio ^ 2 * Real.exp (-2 * v) := by
-      have hsum : Real.exp (-v) * Real.exp (-v) = Real.exp (-2 * v) := by
-        rw [← Real.exp_add]
-        congr 1
-        ring
-      calc
-        Real.exp (-v) * 1 * (Real.goldenRatio ^ 2 * Real.exp (-v))
-            = Real.goldenRatio ^ 2 * (Real.exp (-v) * Real.exp (-v)) := by ring
-        _ = Real.goldenRatio ^ 2 * Real.exp (-2 * v) := by rw [hsum]
-    exact hexp
+    have hsum : Real.exp (-v) * Real.exp (-v) = Real.exp (-2 * v) := by
+      rw [← Real.exp_add]
+      congr 1 <;> ring
+    calc
+      Real.exp (-v) * 1 * (Real.goldenRatio ^ 2 * Real.exp (-v))
+          = Real.goldenRatio ^ 2 * (Real.exp (-v) * Real.exp (-v)) := by ring
+      _ = Real.goldenRatio ^ 2 * Real.exp (-2 * v) := by rw [hsum]
   have h_phi_pos : 0 < Real.goldenRatio := Real.goldenRatio_pos
   have h_pos : 0 < detG Real.goldenRatio v := by
     rw [h_det]
-    positivity
+    exact mul_pos (pow_pos h_phi_pos 2) (Real.exp_pos _)
   exact ⟨h_det, h_pos, Real.sqrt_pos.mpr h_pos⟩
 theorem inversion_metrica_direcciones (v : ℝ) :
     g_uu v * peso_u v = 1 ∧
@@ -46,7 +42,7 @@ theorem inversion_metrica_direcciones (v : ℝ) :
     have h_exp : Real.exp (-v) * Real.exp v = 1 := by
       rw [← Real.exp_add, neg_add_cancel, Real.exp_zero]
     have h_phi : Real.goldenRatio ^ 2 * Real.goldenRatio⁻¹ ^ 2 = 1 := by
-      field_simp [h_phi_ne]
+      field_simp [h_phi_ne] <;> ring
     calc
       Real.goldenRatio ^ 2 * Real.exp (-v) * (Real.goldenRatio⁻¹ ^ 2 * Real.exp v)
           = (Real.goldenRatio ^ 2 * Real.goldenRatio⁻¹ ^ 2) * (Real.exp (-v) * Real.exp v) := by
