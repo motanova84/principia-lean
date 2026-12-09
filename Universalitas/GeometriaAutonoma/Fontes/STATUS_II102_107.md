@@ -1,0 +1,2 @@
+# Recuperación II.102–107
+II.102: positividad y núcleo puntual de densidad; hermiticidad y paralelogramo pendientes en Lean. II.104: consecuencias escalares de simetría y coercividad, sin operador no acotado. II.105: estructura del potencial, no clausurabilidad. II.106: transformación de condiciones de interfaz, no construcción de extensión autoadjunta. II.107: retorno clásico y región permitida, no teorema de espectro esencial. Reconstrucciones parciales, no originales literales. Compilación y auditoría pendientes. II.103 ya registrado. No sustituir las fuentes históricas.
