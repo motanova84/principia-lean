@@ -17,19 +17,17 @@ def audit(source, log):
     if re.search(r"\bsorryAx\b|\berror:|declaration uses .sorry.", out):
         raise ValueError("Lean error or sorry dependency")
     results = {}
-    for line in out.splitlines():
-        m = re.fullmatch(r"'([^']+)' depends on axioms: \[(.*)\]", line.strip())
-        if m:
-            name, deps = m.groups()
-            if name in results:
-                raise ValueError(f"Duplicate report: {name}")
-            results[name] = {x.strip() for x in deps.split(",") if x.strip()}
-            continue
-        m = re.fullmatch(r"'([^']+)' does not depend on any axioms", line.strip())
-        if m:
-            if m[1] in results:
-                raise ValueError(f"Duplicate report: {m[1]}")
-            results[m[1]] = set()
+    # Lean pretty-prints long dependency lists over several lines.
+    # Match complete reports, retaining strict duplicate and allowlist checks.
+    reports = re.compile(
+        r"^'([^'\n]+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)[ \t]*$",
+        re.M,
+    )
+    for m in reports.finditer(out):
+        name, deps = m.groups()
+        if name in results:
+            raise ValueError(f"Duplicate report: {name}")
+        results[name] = {x.strip() for x in (deps or "").split(",") if x.strip()}
     matched = set()
     pure = extra = 0
     for target in expected:
