@@ -1,0 +1,14 @@
+# CONFLUENTIA MAGNA — II.142–145
+Autor del proyecto: José Manuel Mota Burruezo. QCAL. f0=141.7001 Hz, Psi_ref=0.999999.
+## Fuentes ancladas
+II.142 2f61d2746d64887ce5e33de1bfbf3921bce341e6; II.143 f01dca5a194eeb79412d177b5471d270111a2cdb; II.144 e6ef6e834e0f26ee47250eb0a89c28d0274d909c; II.145 be397175bfb97de455a7cf63261888890033ed02. Diez enunciados, cuerpos preservados, comentarios abreviados. Compilación y auditoría pendientes.
+## Continuo
+Para densidades f_h medibles, f_h→f casi en todas partes y |f_h|≤g∈L¹, convergencia dominada da ∫f_h→∫f. Para dominio de medida finita y ||f_h-f||∞≤M_h→0, error≤M_h vol. Las sumas finitas y monotonía de cotas no implican esas hipótesis ni ausencia de aliasing. Para cuadratura en curva fija con integrando Lipschitz M, error≤MLh/2. Holonomía abeliana hereda esta cota por |exp(ia)-exp(ib)|≤|a-b|. No deduce control de dT. Acción axial con F=dA, sin contribución de frontera: delta S=c∫chi dT∧F; |delta S|≤|c| ||chi||∞ ||dT||₂ ||F||₂ con métrica positiva auxiliar.
+## Fibrados
+Comparar secciones o proyecciones exige codominio común e identificaciones explícitas. Para fibrados hermíticos de línea L_EM,L_esp sobre G, la conexión tensorial sobre L_EM⊗L_esp tiene holonomía producto. La conexión de Hom(L_esp,L_EM)=L_EM⊗L_esp* tiene holonomía cociente; coincidencia de conexiones no equivale a compensación salvo identificación dual apropiada. Una sección paralela global no nula existe para conexión de holonomía trivial sobre base conexa; planitud local sola no basta. Fase 2πn cierra exp(i theta), no implica conservación de energía ni cuantización física. Λ_G=α δζ conserva las unidades de δζ; para magnitud adimensional dividir por frecuencia de referencia explícita. No inferir probabilidad de conciencia de su inverso.
+## Dinámica propuesta (addendum, sin renumerar Gradus del autor)
+Sobre T^15 de ciclos, phi_k=arg(h_EM,k h_esp,k), D=(1/30)Σ(1-cos phi_k), Psi_conc=1-D. Proponer phi'_k=-kappa sin phi_k, kappa>0 con unidades de tiempo inverso. Entonces D'=-kappa/30 Σ sin² phi_k≤0. En cada carta |phi_k(0)|<π, tan(phi_k(t)/2)=exp(-kappa t)tan(phi_k(0)/2). Si |phi_k(0)|≤r<π, D'≤-kappa(1+cos r)D y D(t)≤D(0)exp(-kappa(1+cos r)t). Fases antipodales π son equilibrios no concordantes, por tanto no convergencia global para todos los datos. Esta es una dinámica elegida, no derivada de Maxwell–Cartan ni de f0. Positividad de d² por sí sola no prueba disipación temporal.
+## Numeración
+II.142–145 siguen numeración y títulos del autor; las anteriores propuestas de numeración sobre holonomía, ángulo y Maxwell–Cartan se conservan como addenda analíticos, no reemplazan fuentes.
+## Frontera
+Identidad det_zeta(H-z)=xi(1/2+iz), construcción diferencial de M7/Xi, deducción de parámetros y contrastación experimental siguen abiertas. No se afirma prueba RH, NS ni teoría empírica de conciencia.
