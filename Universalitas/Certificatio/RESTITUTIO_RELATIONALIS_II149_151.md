@@ -1,0 +1,12 @@
+# RESTITUTIO RELATIONALIS — II.149–151
+Autor del proyecto: José Manuel Mota Burruezo. QCAL. f0=141.7001 Hz; Psi_ref=0.999999.
+## Trazabilidad
+II.147 archivo verificado por lectura, blob d7d50921bd6faacf1a93e12bdea0ffd6d8d4257c. II.148 recuperado 9375e9e60bec4c7fe746aad3de3d7b5f39c6088a. II.149 296bcd509fa7dcb41eb9d92c4cb089b42a258464. II.150 107e513fd1caa1a95f24415e42a57358b7a345f6. II.151 bc87ba951a784787f84351cec4cccd7a63a8200c. Adaptaciones de fuentes aportadas, no transcripciones literales. II.150–151 importan II.149; verificar configuración de rutas y compilación previa de dependencias en CI. Compilación y auditoría pendientes.
+## Operador K7
+L=7I-J, diagonal 6, fuera de diagonal -1. P=J/7, Q=I-P, proyectores ortogonales. L=7Q. Energía x^T Lx=sum_{i<j}(x_i-x_j)^2=7||Qx||². Núcleo constantes, espectro 0 (1), 7 (6). w=Phi7²=(4+sqrt7)/2>0. wL=7wQ. Para w=0 núcleo completo, no solo constantes. La ponderación es una elección de modelo.
+## Relajación
+R_tau=I-tau wL=P+(1-7w tau)Q. R_tau^n=P+(1-7w tau)^n Q para n>=0. Conserva promedio. Energía transversal multiplicada por (1-7w tau)^(2n). No amplificación iff 0<=tau<=2/(7w), contracción estricta transversal iff 0<tau<2/(7w). tau*=1/(7w)=2(4-sqrt7)/63 da R=P. En el extremo 2/(7w) hay oscilación de signo sin disipación. Para w=1 se recupera II.151. Positividad componente a componente (matriz estocástica no negativa) exige 0<=tau<=1/(6w), condición distinta de estabilidad L².
+## Grafo de ciclos elegido
+Árbol estrella raíz 0; quince cuerdas identificadas con aristas de K6. Grafo de ciclos L(K6), adyacencia si comparten arista del árbol. Incidencia no orientada B 6x15: BB^T=4I+J, B^TB=2I+A. Laplaciano C=10I-B^TB, espectro 0 (1),6 (5),10 (9). Depende de construcción elegida, no identificación con Gram orientada de ciclos. Proyectores espectrales P0=(C-6I)(C-10I)/60, P6=C(10I-C)/24, P10=C(C-6I)/40. P0=J15/15. En dos etapas (I-C/10)(I-C/6)=P0. Es una restitución polinómica exacta del promedio; la etapa 1/6 no es necesariamente una matriz de transición no negativa, aunque es contractiva en L². Mejor paso constante de peor caso transversal es tau=1/8 con factor de amplitud 1/4. Para wC, pasos divididos por w.
+## Alcance
+Resultados analíticos finitos, no deducción de dinámica física Maxwell–Cartan. II.146 no aportado. Identidad espectral con xi y validación experimental abiertas. Los nuevos teoremas de proyectores, potencias y filtro polinómico requieren formalización Lean independiente.
