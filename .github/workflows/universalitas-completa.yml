@@ -1,0 +1,114 @@
+name: Universalitas certificatio completa
+on:
+  workflow_dispatch:
+  push:
+    branches: [relatio-rigiditatis-archive]
+    paths:
+      - 'Universalitas/**'
+      - '.github/workflows/universalitas-completa.yml'
+      - 'lean-toolchain'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          mkdir -p evidence-integrity
+          git rev-parse HEAD > evidence-integrity/commit.txt
+          python Universalitas/Certificatio/sigillum.py | tee evidence-integrity/sigillum.log
+          python Universalitas/Certificatio/sigillum.py --check
+          cp Universalitas/Certificatio/SHA256SUMS.snapshot evidence-integrity/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: universalitas-integrity
+          path: evidence-integrity/
+  numerical:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy mpmath
+      - name: Execute regression suite
+        run: |
+          set -euo pipefail
+          mkdir -p evidence-numerical
+          git rev-parse HEAD > evidence-numerical/commit.txt
+          pip freeze > evidence-numerical/dependencies.txt
+          python Universalitas/Certificatio/laboratorium.py | tee evidence-numerical/laboratorium.log
+          cp Universalitas/Certificatio/resultados.json evidence-numerical/results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: universalitas-numerical
+          path: evidence-numerical/
+  lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bootstrap Lake manifest
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          if [ ! -f lake-manifest.json ]; then lake update; fi
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Recursive compilation and explicit axiom inventory
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p evidence-lean
+          git rev-parse HEAD > evidence-lean/commit.txt
+          lake env lean --version > evidence-lean/lean-version.txt
+          ulimit -s 65536
+          status=0
+          count=0
+          while IFS= read -r -d '' file; do
+            count=$((count+1))
+            dest="evidence-lean/${file%.lean}"
+            mkdir -p "$(dirname "$dest")"
+            if timeout 300 lake env lean -s 65536 "$file" > "$dest.log" 2>&1; then
+              echo "$file: COMPILED" | tee -a evidence-lean/status.txt
+              if grep -Eq 'declaration uses .sorry.|uses sorryAx' "$dest.log"; then
+                echo "$file: ADMISSION WARNING" | tee -a evidence-lean/status.txt
+                status=1
+              fi
+              if grep -q '#print axioms' "$file"; then
+                if python3 archive/Rigiditatis/audit_axioms.py "$file" "$dest.log" > "$dest.axioms.txt" 2>&1; then
+                  echo "$file: EXPLICIT AXIOM INVENTORY PASSED" | tee -a evidence-lean/status.txt
+                else
+                  echo "$file: AXIOM INVENTORY FAILED" | tee -a evidence-lean/status.txt
+                  status=1
+                fi
+              else
+                echo "$file: NO EXPLICIT AXIOM INVENTORY" | tee -a evidence-lean/status.txt
+                status=1
+              fi
+            else
+              echo "$file: COMPILE FAILED OR TIMED OUT" | tee -a evidence-lean/status.txt
+              status=1
+            fi
+          done < <(find Universalitas -type f -name '*.lean' -print0 | sort -z)
+          echo "Attempted modules: $count" | tee -a evidence-lean/status.txt
+          test "$count" -gt 0 || status=1
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: universalitas-lean-recursive
+          path: evidence-lean/
