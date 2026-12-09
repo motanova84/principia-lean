@@ -1,0 +1,13 @@
+# INCIDENCIA ET FIRMITAS — II.153–154
+Autor del proyecto: José Manuel Mota Burruezo. f0=141.7001 Hz; Psi_ref=0.999999.
+Fuentes: Gradus153PerturbacionOperadorQuinceCiclos.lean (3286cd39d1b25202965c49dddae6636517012b7e), Gradus154CotaBilinealQuinceCiclos.lean (5c6fa2ac83acd63164877cece5fd8b59521c0617). Cuerpos de prueba preservados; comentarios abreviados. Compilación y auditoría pendientes.
+## Incidencia orientada y cota óptima
+Árbol estrella raíz 0. Ordenar primero seis aristas radiales 0→i y luego quince cuerdas i→j (i<j). B=[D^T|I15] con D columnas e_i-e_j en R6. DD^T=6I-J; G=BB^T=I+D^TD tiene autovalores 1(10),7(5). ||B||₂=sqrt7. Suma absoluta de fila de G=11: diagonal 3, ocho entradas de magnitud 1. Para ΔW diagonal real, |Δw|≤δ, E=B ΔW B^T, ||E||₂≤7δ, óptima en clase de perturbaciones de peso independientes (ΔW=δI). Cota 11δ sigue válida en norma infinito y no es la cota óptima euclídea. Bilineal |y^T E x|≤7δ ||y||₂||x||₂; con máximos Mx,My ≤105δ Mx My frente a 165δ. Con δ=.002, norma≤.014 frente a .022. Para W=I+ΔW, 0≤δ<1, (1-δ)G≼BWB^T≼(1+δ)G por congruencia. El operador ideal G es positivo definido, sin núcleo MAR uniforme.
+## Normalización
+G^-1=I-D^TD/7. H=G^-1/2 BWB^T G^-1/2 satisface ||H-I||₂≤δ. Para el paso x'=x-G^-1 BWB^T x, contracción ||x'||_G≤δ||x||_G, donde ||x||_G²=x^TGx. Es restitución a cero de las coordenadas de defecto, no conservación de promedio. No aplicar el filtro de C (espectro 0,6,10) a G (espectro 1,7). El grafo triangular usa incidencia NO orientada y una dinámica distinta.
+## Hipótesis física
+La cota de fase |z-1|≤2 sqrt(1-Psi) no implica automáticamente una cota de pesos reales. Hace falta ley constitutiva Lipschitz, p.ej. w=Re(z)=cos θ, w0=1, entonces |Δw|≤2(1-Psi) (tolerancia uniforme por arista), dando ||E||₂≤14(1-Psi)=.000014 para 1e-6. Este ejemplo es una elección de modelo, no una derivación de Maxwell–Cartan. El peso Phi7² multiplica cotas absolutas; las relativas no cambian.
+## Verificación numérica local
+Se ejecutó Python/NumPy con incidencia entera: DD^T=6I-J, (G-I)(G-7I)=0 y suma de magnitudes por fila 11 verificados exactamente. 1000 perturbaciones uniformes independientes en [-.002,.002], generador default_rng(1417): máximo observado .01282085311917009; caso uniforme +.002 da .014000000000000007. No es experimento físico. El argumento analítico prueba la cota sin muestreo.
+## Pendientes
+Formalización Lean de B concreta, identidad espectral, normas euclídeas y precondicionamiento. Vincular pesos con geometría diferencial, y construir perturbación específica del Laplaciano triangular si se pretende aplicar filtro polinómico 6,10. II.152 fuente literal registrada; II.151 versión literal y cierre de archivo anterior pendientes.
