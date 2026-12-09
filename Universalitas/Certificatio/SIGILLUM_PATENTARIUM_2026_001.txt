@@ -1,0 +1,8 @@
+QCAL-PATENTARIUM-2026-001
+Version: 1.0
+Declared date: 2026-12-09
+Algorithm: SHA-256 over exact bytes of private SHA256SUMS manifest including a random 256-bit nonce file.
+Commitment: 50d159044cf5aae65f266d95033d5c4599051c3d181743ffb0e2c928abd6e447
+Status: internal preregistration commitment only.
+The underlying dossier and nonce are not published here.
+This record is not an official patent filing, qualified timestamp, proof of inventorship or patentability determination. Existing license grants remain unchanged.
