@@ -1,0 +1,2 @@
+# II.104 — Spectralis
+Si T es simétrico y su forma satisface \(\langle x,Tx\rangle\ge\|x\|^2/4\) en su dominio, un autovector no nulo con autovalor real lambda satisface lambda>=1/4 dividiendo por ||x||². Para autovectores con autovalores reales distintos, simetría da \((\lambda_2-\lambda_1)\langle x,y\rangle=0\). No prueba autoadjunción del operador diferencial. El código original usa mapas lineales definidos en todo H; hace falta dominio explícito para el operador no acotado.

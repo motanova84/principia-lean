@@ -1,0 +1,2 @@
+# II.107 — Natura spectri
+V_A=1/4+Ae^v. A>0 confina hacia +infty, tiende a 1/4 hacia -infty. Sobre R, formas naturales: H>=1/4 y sucesiones de Weyl localizadas hacia -infty dan sigma_ess=[1/4,infty). Sobre [v0,infty), A>0, Dirichlet o Robin fijo: resolvente compacto por control de cola y Rellich local; A=0 conserva continuo. Intervalo compacto regular: discreto. No se deduce catálogo discreto de la métrica local.

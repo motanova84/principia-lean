@@ -1,0 +1,2 @@
+# II.113 — Duplex ramus
+Dos ramas idénticas v>=v0, phi_+=phi_-, phi'_++phi'_-=0. Bajo phi=Phi^{-1/2}e^{v/2}w: w_+=w_-, w'_++w'_-+(w_++w_-)/2=0. Sector impar Dirichlet; sector par w'+w/2=0. Función característica para alturas reales: K_{2i gamma}(r0)[r0 K'_{2i gamma}(r0)+K_{2i gamma}(r0)]. Los posibles autovalores inferiores a 1/4 requieren análisis separado. Modelo propuesto, no identificación global.

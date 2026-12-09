@@ -1,0 +1,3 @@
+# ANCORATIO II.101–115 — Geometria autonoma
+Autor José Manuel Mota Burruezo. QCAL: f0=141.7001 Hz y Psi_ref=0.999999 son parámetros declarados, no resultados derivados.
+Consolidación matemática de la conversación, no transcripción literal. Documentos individuales II.101–115. Las fuentes Lean candidatas son reconstrucciones compactas de identidades algebraicas, no certificaciones ni formalización completa de análisis funcional. No se modifica ningún archivo anterior. Pendiente: recuperar fuentes históricas literales II.095–100 y II.101–111 si se requieren; compilación Lean, auditoría de axiomas, láminas originales independientes, laboratorio y hashes SHA-256. No declarar RH ni NS3D resueltas. No abrir II.116 hasta registrar este bloque.

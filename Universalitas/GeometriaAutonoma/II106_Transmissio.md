@@ -1,0 +1,2 @@
+# II.106 — Transmissio in plicatura
+Modelo de dos ramas con interfaz regular, métrica inducida compatible. Continuidad phi_+=phi_- y suma de derivadas normales exteriores cero (o flujo ponderado para densidades distintas). La forma cerrada debe construirse sobre pares con trazas coincidentes. La condición de flujo emerge de Green. No se ha identificado esta interfaz con la garganta global singular de Circuiris.
