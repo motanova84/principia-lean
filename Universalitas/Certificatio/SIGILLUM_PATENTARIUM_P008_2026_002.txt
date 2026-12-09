@@ -1,0 +1,6 @@
+QCAL-P008-2026-002
+Declared date: 2026-12-09
+SHA-256 of private SHA256SUMS manifest including random nonce:
+fcf821f61014bf15aae58b1e04c4a1b6b3dee8e0f9d8f0216eae507c6effc5ab
+Parent commitment: 53ba3e22a0954e9cdcce58251c5fc0d52862ed8bfe0d592ad8e1db7bffb71776
+Internal research preregistration only. No official filing, qualified timestamp, patentability or inventorship determination. No unpublished technical details disclosed. Existing licenses unchanged.
