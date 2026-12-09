@@ -1,0 +1,338 @@
+{
+  "run": 48210003020,
+  "job": 147983497354,
+  "revision": "b58d520cd20a7be9e8232e84f67a80cc1b36266c",
+  "attempted_reported": 92,
+  "observed": 92,
+  "scope": "Parsed visible job log; may omit entries. Audit covers explicit #print axioms only.",
+  "modules": {
+    "Universalitas/08_HaarProjection.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ArchimedeaIntegralis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/AsymptoticDensityThreshold.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraAudit_II055_II062.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraSpectralis/Fontes/Gradus095CrossCorrelation.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraSpectralis/Fontes/Gradus096Arithmetic.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraSpectralis/Fontes/Gradus097Reflection.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraSpectralis/Fontes/Gradus098Synthesis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraSpectralis/Fontes/Gradus099Orthonormality.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ClausuraSpectralis/Fontes/Gradus100SpectralMean.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/CoerciveDefectBridge.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/CoercivitasArithmetica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/CoercivitasUniversalis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/CohomologiaPrimordialis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ConsistentiaEtResolventia.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/ConstantiaConnexionis.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/CurvaturaEtNumerus.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/EnstrophyAbsorption.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/FibraEspectralUniversal.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/FrequentiaIpsiusPi.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus101.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus102FormaQuadratica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus103.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus104Spectralis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus105PotentialStructure.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus106Transmissio.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus107NaturaSpectri.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus108.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus109.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus110.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus111.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus112CanalToroidal.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus113CanalCero.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus114PuenteErgodico.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus115LeyConteo3D.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus116CanalDistinguido.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus116_117.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GeometriaAutonoma/Fontes/Gradus117CorrespondenciaCritica.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/GeometriaAutonoma/GeometriaAutonomaAlgebra.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/GlobalSpectralDensityPositivity.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus078Resolventia.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus079Cayley.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus080Synthesis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus081Temporal.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus082Generator.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus083Derivata.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus084Domain.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus084Spectral.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus085Weights.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus086Series.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus087State.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus088Correlation.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus089Mean.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus090Ergodic.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus090ErgodicIntegral.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus091FiniteErgodic.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/Gradus092InfiniteErgodic.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus093IntegralSeries.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/Gradus094ErgodicSynthesis.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/HierarchiaGeometrica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/IndependentiaArithmetica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/InvariantiaScalae.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LefschetzDynamica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LiNeckCriterion.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LocalisatioCohomologica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LocalitasAdUniversalitatem.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus118LuxNulla.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus119Multiplicativitas.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus119NonCircularitatis.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus120LuxInMotu.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus121LuxPrimordialis.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus122Resolvente.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus123Altitudines.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus123MemoriaRepetitionis.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus124Interferentia.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus125Necessitas.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus126NucleoTraza.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus127PositivitasLucis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus127SpectrumUnitatis.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus128FormaDiagonal.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/LuxUnitatis/Fontes/Gradus129_131EnergiaArchimedeana.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/MonodromiaAdelica.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/OrigoActionis.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/PrimeCombParity.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/PrincipiaCircuirisUnified.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/PureGeometricFrequencyPrediction.lean": [
+      "COMPILED",
+      "AXIOM INVENTORY FAILED"
+    ],
+    "Universalitas/QuantumGeometriae.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/RestitutioMetrica.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ],
+    "Universalitas/ScaleInvarianceAndSpectralSelection.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/ThomusUniversalis.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/TripartiteIdentity.lean": [
+      "COMPILE FAILED OR TIMED OUT"
+    ],
+    "Universalitas/WeilPairPositivity.lean": [
+      "COMPILED",
+      "EXPLICIT AXIOM INVENTORY PASSED"
+    ]
+  }
+}
