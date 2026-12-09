@@ -1,0 +1,2 @@
+# II.095 — Correlatio cruciata
+Para u,v en l², c_k=conj(u_k)v_k, sum |c_k|<=||u||||v||. m_T(a)=(1-exp(-iTa))/(iTa) si a!=0, 1 si a=0, T>0. |m_T|<=1 por representación integral. Por convergencia dominada, sum c_k m_T(gamma_k) -> sum_{gamma_k=0} c_k. Error de cola <=2 sum_{k>=N}|c_k|, NO 2|sum c_k|. Contraejemplo c=(1,-1). Intercambio integral-serie por convergencia uniforme. Para frecuencia desplazada omega usar gamma_k-omega. Resultado analítico; no identifica ceros.
